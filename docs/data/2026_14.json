@@ -58,11 +58,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-4.5 -110 (8/31)",
-      "spread_current_raw": -4.5,
-      "spread_history": [],
-      "total_current": "O/U 43.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+6.5 -115 (12/2)",
+      "spread_current_raw": 6.5,
+      "spread_history": [
+        "-4.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 38.5 (-110.0) (12/2)",
+      "total_history": [
+        "O/U 43.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -122,11 +126,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-6.0 -110 (8/31)",
-      "spread_current_raw": -6.0,
-      "spread_history": [],
-      "total_current": "O/U 48.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-1.5 -120 (12/2)",
+      "spread_current_raw": -1.5,
+      "spread_history": [
+        "-6.0 -110 (8/31)"
+      ],
+      "total_current": "O/U 44.5 (-105.0) (12/2)",
+      "total_history": [
+        "O/U 48.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -167,8 +175,8 @@
         },
         {
           "team": "NO",
-          "depth_chart_starter": "Tyler Shough",
-          "normal_starter_used_for_elite_check": "Tyler Shough",
+          "depth_chart_starter": "Spencer Rattler",
+          "normal_starter_used_for_elite_check": "Spencer Rattler",
           "is_elite_starter": false,
           "backup_starting": false,
           "rookie_starting": false,
@@ -184,11 +192,78 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -110 (8/31)",
-      "spread_current_raw": -2.5,
-      "spread_history": [],
-      "total_current": "O/U 43.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-6.5 -105 (12/2)",
+      "spread_current_raw": -6.5,
+      "spread_history": [
+        "-2.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 45.5 (-105.0) (12/2)",
+      "total_history": [
+        "O/U 43.5 (-110.0) (8/31)"
+      ],
+      "home_score": null,
+      "away_score": null,
+      "is_final": false
+    },
+    {
+      "game_id": "2026_14_KC_CIN",
+      "home_team": "CIN",
+      "away_team": "KC",
+      "gameday": "2026-12-13",
+      "gametime": "13:00",
+      "weekday": "Sunday",
+      "home_win_probability": 0.555,
+      "away_win_probability": 0.445,
+      "favored": "CIN",
+      "raw_strength_score": 0.22,
+      "feature_breakdown": {
+        "third_down_coefficient_home": 1.0,
+        "ypp_off_coefficient_home": -1.0,
+        "ypp_def_coefficient_home": -1.0,
+        "rest_coefficient_home": -0.5
+      },
+      "power_rating_implied_spread": -0.33,
+      "neutral_site": false,
+      "qb_candidates": [
+        {
+          "team": "CIN",
+          "depth_chart_starter": "Joe Burrow",
+          "normal_starter_used_for_elite_check": "Joe Burrow",
+          "is_elite_starter": true,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        },
+        {
+          "team": "KC",
+          "depth_chart_starter": "Patrick Mahomes",
+          "normal_starter_used_for_elite_check": "Patrick Mahomes",
+          "is_elite_starter": true,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        }
+      ],
+      "home_injuries": [],
+      "away_injuries": [],
+      "situational_note": "",
+      "player_impact_entries": {
+        "home": [],
+        "away": []
+      },
+      "spread_current": "-1.5 -105 (12/2)",
+      "spread_current_raw": -1.5,
+      "spread_history": [
+        "-1.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 50.5 (+100.0) (12/2)",
+      "total_history": [
+        "O/U 48.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -246,8 +321,10 @@
       "spread_current": "-1.5 -110 (8/31)",
       "spread_current_raw": -1.5,
       "spread_history": [],
-      "total_current": "O/U 40.5 (-110.0) (8/31)",
-      "total_history": [],
+      "total_current": "O/U 40.5 (-115.0) (12/2)",
+      "total_history": [
+        "O/U 40.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -304,11 +381,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-7.5 -110 (8/31)",
-      "spread_current_raw": -7.5,
-      "spread_history": [],
-      "total_current": "O/U 47.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-11.5 -115 (12/2)",
+      "spread_current_raw": -11.5,
+      "spread_history": [
+        "-7.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 55.5 (-110.0) (12/2)",
+      "total_history": [
+        "O/U 47.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -367,11 +448,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+5.5 -110 (8/31)",
-      "spread_current_raw": 5.5,
-      "spread_history": [],
-      "total_current": "O/U 46.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+15.5 +100 (12/2)",
+      "spread_current_raw": 15.5,
+      "spread_history": [
+        "+5.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 43.5 (-115.0) (12/2)",
+      "total_history": [
+        "O/U 46.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -430,11 +515,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+5.5 -110 (8/31)",
-      "spread_current_raw": 5.5,
-      "spread_history": [],
-      "total_current": "O/U 39.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+3.0 -105 (12/2)",
+      "spread_current_raw": 3.0,
+      "spread_history": [
+        "+5.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-120.0) (12/2)",
+      "total_history": [
+        "O/U 39.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -491,11 +580,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-5.5 -110 (8/31)",
-      "spread_current_raw": -5.5,
-      "spread_history": [],
-      "total_current": "O/U 46.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-3.5 -110 (12/2)",
+      "spread_current_raw": -3.5,
+      "spread_history": [
+        "-5.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-110.0) (12/2)",
+      "total_history": [
+        "O/U 46.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -551,11 +644,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+1.5 -110 (8/31)",
-      "spread_current_raw": 1.5,
-      "spread_history": [],
-      "total_current": "O/U 44.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+2.5 -115 (12/2)",
+      "spread_current_raw": 2.5,
+      "spread_history": [
+        "+1.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 46.5 (-110.0) (12/2)",
+      "total_history": [
+        "O/U 44.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -613,69 +710,12 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+5.5 -110 (8/31)",
-      "spread_current_raw": 5.5,
-      "spread_history": [],
-      "total_current": "O/U 43.5 (-110.0) (8/31)",
-      "total_history": [],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
-    },
-    {
-      "game_id": "2026_14_KC_CIN",
-      "home_team": "CIN",
-      "away_team": "KC",
-      "gameday": "2026-12-13",
-      "gametime": "16:25",
-      "weekday": "Sunday",
-      "home_win_probability": 0.555,
-      "away_win_probability": 0.445,
-      "favored": "CIN",
-      "raw_strength_score": 0.22,
-      "feature_breakdown": {
-        "third_down_coefficient_home": 1.0,
-        "ypp_off_coefficient_home": -1.0,
-        "ypp_def_coefficient_home": -1.0,
-        "rest_coefficient_home": -0.5
-      },
-      "power_rating_implied_spread": -0.33,
-      "neutral_site": false,
-      "qb_candidates": [
-        {
-          "team": "CIN",
-          "depth_chart_starter": "Joe Burrow",
-          "normal_starter_used_for_elite_check": "Joe Burrow",
-          "is_elite_starter": true,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        },
-        {
-          "team": "KC",
-          "depth_chart_starter": "Patrick Mahomes",
-          "normal_starter_used_for_elite_check": "Patrick Mahomes",
-          "is_elite_starter": true,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        }
+      "spread_current": "-3.5 -105 (12/2)",
+      "spread_current_raw": -3.5,
+      "spread_history": [
+        "+5.5 -110 (8/31)"
       ],
-      "home_injuries": [],
-      "away_injuries": [],
-      "situational_note": "",
-      "player_impact_entries": {
-        "home": [],
-        "away": []
-      },
-      "spread_current": "-1.5 -110 (8/31)",
-      "spread_current_raw": -1.5,
-      "spread_history": [],
-      "total_current": "O/U 48.5 (-110.0) (8/31)",
+      "total_current": "O/U 43.5 (-110.0) (8/31)",
       "total_history": [],
       "home_score": null,
       "away_score": null,
@@ -736,11 +776,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-7.5 -110 (8/31)",
-      "spread_current_raw": -7.5,
-      "spread_history": [],
-      "total_current": "O/U 45.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-7.0 -104 (12/2)",
+      "spread_current_raw": -7.0,
+      "spread_history": [
+        "-7.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 41.5 (-105.0) (12/2)",
+      "total_history": [
+        "O/U 45.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -796,11 +840,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+1.5 -105 (8/31)",
-      "spread_current_raw": 1.5,
-      "spread_history": [],
-      "total_current": "O/U 49.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-3.5 -110 (12/2)",
+      "spread_current_raw": -3.5,
+      "spread_history": [
+        "+1.5 -105 (8/31)"
+      ],
+      "total_current": "O/U 47.5 (-105.0) (12/2)",
+      "total_history": [
+        "O/U 49.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -857,11 +905,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-1.5 -110 (8/31)",
-      "spread_current_raw": -1.5,
-      "spread_history": [],
-      "total_current": "O/U 49.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+3.0 -110 (12/2)",
+      "spread_current_raw": 3.0,
+      "spread_history": [
+        "-1.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 46.5 (-115.0) (12/2)",
+      "total_history": [
+        "O/U 49.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -917,11 +969,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 -110 (8/31)",
-      "spread_current_raw": -3.0,
-      "spread_history": [],
-      "total_current": "O/U 44.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-6.5 -110 (12/2)",
+      "spread_current_raw": -6.5,
+      "spread_history": [
+        "-3.0 -110 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-105.0) (12/2)",
+      "total_history": [
+        "O/U 44.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
