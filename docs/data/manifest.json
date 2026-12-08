@@ -69,10 +69,15 @@
       "season": 2026,
       "week": 14,
       "file": "2026_14.json"
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "file": "2026_15.json"
     }
   ],
   "latest": {
     "season": 2026,
-    "week": 14
+    "week": 15
   }
 }
