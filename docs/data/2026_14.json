@@ -51,16 +51,111 @@
           "depth_chart_conflict": null
         }
       ],
-      "home_injuries": [],
-      "away_injuries": [],
+      "home_injuries": [
+        {
+          "name": "Morgan Moses",
+          "position": "T",
+          "status": "Limited (practice) - Foot",
+          "trend": [],
+          "usage_note": "95% off. snaps"
+        },
+        {
+          "name": "Carlton Davis III",
+          "position": "CB",
+          "status": "Limited (practice) - Knee",
+          "trend": [],
+          "usage_note": "92% def. snaps"
+        },
+        {
+          "name": "Reggie Gilliam",
+          "position": "FB",
+          "status": "Limited (practice) - Knee",
+          "trend": [],
+          "usage_note": "3% target share (3 gm) &middot; 21% off. snaps"
+        },
+        {
+          "name": "Christian Elliss",
+          "position": "LB",
+          "status": "Limited (practice) - Foot",
+          "trend": [],
+          "usage_note": "56% def. snaps"
+        },
+        {
+          "name": "Christian Barmore",
+          "position": "DT",
+          "status": "Limited (practice) - Knee",
+          "trend": [],
+          "usage_note": "66% def. snaps"
+        },
+        {
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "status": "Limited (practice) - Ankle",
+          "trend": [],
+          "usage_note": "9% target share (19 gm) &middot; 27% off. snaps"
+        },
+        {
+          "name": "Charles Woods",
+          "position": "CB",
+          "status": "Limited (practice) - Ankle",
+          "trend": [],
+          "usage_note": "13% def. snaps"
+        },
+        {
+          "name": "Drake Maye",
+          "position": "QB",
+          "status": "DNP (practice) - Fibula",
+          "trend": [],
+          "usage_note": "2% target share (2 gm) &middot; 97% off. snaps"
+        }
+      ],
+      "away_injuries": [
+        {
+          "name": "Kyle Van Noy",
+          "position": "LB",
+          "status": "DNP (practice) - Not injury related - personal matter",
+          "trend": [],
+          "usage_note": "50% def. snaps"
+        },
+        {
+          "name": "Andrew Van Ginkel",
+          "position": "LB",
+          "status": "DNP (practice) - Shoulder",
+          "trend": [],
+          "usage_note": "76% def. snaps"
+        },
+        {
+          "name": "Blake Cashman",
+          "position": "LB",
+          "status": "Limited (practice) - Back",
+          "trend": [],
+          "usage_note": "96% def. snaps"
+        },
+        {
+          "name": "Isaiah Rodgers",
+          "position": "CB",
+          "status": "DNP (practice) - Thigh",
+          "trend": [],
+          "usage_note": "90% def. snaps"
+        },
+        {
+          "name": "Myles Price",
+          "position": "WR",
+          "status": "DNP (practice) - Groin",
+          "trend": [],
+          "usage_note": "2% off. snaps"
+        }
+      ],
       "situational_note": "",
       "player_impact_entries": {
         "home": [],
         "away": []
       },
-      "spread_current": "+5.5 -115 (12/7)",
-      "spread_current_raw": 5.5,
+      "spread_current": "+4.5 -105 (12/8)",
+      "spread_current_raw": 4.5,
       "spread_history": [
+        "+5.5 -114 (12/8)",
+        "+5.5 -115 (12/7)",
         "+5.5 -110 (12/7)",
         "+6.5 -115 (12/6)",
         "+6.5 -110 (12/3)",
@@ -341,15 +436,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-4.5 -120 (12/7)",
+      "spread_current": "-4.5 +100 (12/8)",
       "spread_current_raw": -4.5,
       "spread_history": [
+        "-4.5 -115 (12/8)",
+        "-4.5 -120 (12/7)",
         "-3.5 -120 (12/7)",
         "-3.5 -116 (12/6)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 36.5 (-110.0) (12/6)",
+      "total_current": "O/U 35.5 (-115.0) (12/8)",
       "total_history": [
+        "O/U 36.5 (-110.0) (12/6)",
         "O/U 40.5 (-105.0) (12/4)",
         "O/U 40.5 (-115.0) (12/2)",
         "O/U 40.5 (-110.0) (8/31)"
@@ -409,9 +507,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-8.5 -110 (12/7)",
+      "spread_current": "-8.5 +100 (12/8)",
       "spread_current_raw": -8.5,
       "spread_history": [
+        "-8.5 -110 (12/7)",
         "-9.5 -116 (12/6)",
         "-11.5 -115 (12/2)",
         "-7.5 -110 (8/31)"
@@ -490,8 +589,9 @@
         "+15.5 +100 (12/2)",
         "+5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 43.5 (-104.0) (12/7)",
+      "total_current": "O/U 42.5 (-110.0) (12/8)",
       "total_history": [
+        "O/U 43.5 (-104.0) (12/7)",
         "O/U 42.5 (-110.0) (12/7)",
         "O/U 42.5 (-115.0) (12/6)",
         "O/U 43.5 (-115.0) (12/2)",
@@ -555,15 +655,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -110 (12/7)",
-      "spread_current_raw": 3.0,
+      "spread_current": "+2.5 -105 (12/8)",
+      "spread_current_raw": 2.5,
       "spread_history": [
+        "+3.0 -110 (12/7)",
         "+3.5 -115 (12/7)",
         "+3.0 -105 (12/2)",
         "+5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-105.0) (12/7)",
+      "total_current": "O/U 42.5 (-120.0) (12/8)",
       "total_history": [
+        "O/U 42.5 (-115.0) (12/8)",
+        "O/U 42.5 (-105.0) (12/7)",
         "O/U 41.5 (-110.0) (12/7)",
         "O/U 42.5 (-110.0) (12/6)",
         "O/U 42.5 (-120.0) (12/2)",
@@ -625,15 +728,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 -115 (12/7)",
-      "spread_current_raw": -3.0,
+      "spread_current": "-2.5 -115 (12/8)",
+      "spread_current_raw": -2.5,
       "spread_history": [
+        "-3.0 -112 (12/8)",
+        "-3.0 -115 (12/7)",
         "-3.5 -105 (12/7)",
         "-3.5 -110 (12/2)",
         "-5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-116.0) (12/7)",
+      "total_current": "O/U 41.5 (-105.0) (12/8)",
       "total_history": [
+        "O/U 41.5 (-116.0) (12/7)",
         "O/U 42.5 (-115.0) (12/7)",
         "O/U 42.5 (-110.0) (12/2)",
         "O/U 46.5 (-110.0) (8/31)"
@@ -692,9 +798,11 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -115 (12/7)",
-      "spread_current_raw": 3.0,
+      "spread_current": "+2.5 -105 (12/8)",
+      "spread_current_raw": 2.5,
       "spread_history": [
+        "+2.5 -106 (12/8)",
+        "+3.0 -115 (12/7)",
         "+3.0 -105 (12/7)",
         "+3.5 -120 (12/6)",
         "+2.5 -110 (12/6)",
@@ -766,9 +874,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.5 +100 (12/7)",
-      "spread_current_raw": -3.5,
+      "spread_current": "-3.0 -105 (12/8)",
+      "spread_current_raw": -3.0,
       "spread_history": [
+        "-3.5 +100 (12/7)",
         "-3.5 -114 (12/7)",
         "-3.0 -120 (12/6)",
         "-3.5 +100 (12/3)",
@@ -839,15 +948,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-6.5 -120 (12/7)",
-      "spread_current_raw": -6.5,
+      "spread_current": "-7.0 -110 (12/8)",
+      "spread_current_raw": -7.0,
       "spread_history": [
+        "-6.5 -120 (12/7)",
         "-7.0 -105 (12/7)",
         "-7.0 -104 (12/2)",
         "-7.5 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-105.0) (12/7)",
+      "total_current": "O/U 40.5 (-114.0) (12/8)",
       "total_history": [
+        "O/U 40.5 (-105.0) (12/7)",
         "O/U 40.5 (-110.0) (12/7)",
         "O/U 41.5 (-105.0) (12/2)",
         "O/U 45.5 (-110.0) (8/31)"
@@ -908,15 +1019,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-5.5 -120 (12/7)",
-      "spread_current_raw": -5.5,
+      "spread_current": "-6.5 +100 (12/8)",
+      "spread_current_raw": -6.5,
       "spread_history": [
+        "-5.5 -120 (12/7)",
         "-4.5 -104 (12/7)",
         "-3.5 -110 (12/2)",
         "+1.5 -105 (8/31)"
       ],
-      "total_current": "O/U 46.5 (-115.0) (12/7)",
+      "total_current": "O/U 46.5 (-110.0) (12/8)",
       "total_history": [
+        "O/U 46.5 (-115.0) (12/7)",
         "O/U 47.5 (-115.0) (12/7)",
         "O/U 46.5 (-110.0) (12/3)",
         "O/U 47.5 (-105.0) (12/2)",
@@ -977,9 +1090,11 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+2.5 -115 (12/7)",
+      "spread_current": "+2.5 -110 (12/8)",
       "spread_current_raw": 2.5,
       "spread_history": [
+        "+2.5 -114 (12/8)",
+        "+2.5 -115 (12/7)",
         "+2.5 -105 (12/7)",
         "+3.0 -115 (12/3)",
         "+3.0 -110 (12/2)",
@@ -1047,14 +1162,16 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-6.5 -105 (12/7)",
+      "spread_current": "-6.5 -110 (12/8)",
       "spread_current_raw": -6.5,
       "spread_history": [
+        "-6.5 -105 (12/7)",
         "-6.5 -110 (12/2)",
         "-3.0 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-115.0) (12/7)",
+      "total_current": "O/U 40.5 (-105.0) (12/8)",
       "total_history": [
+        "O/U 40.5 (-115.0) (12/7)",
         "O/U 40.5 (-110.0) (12/7)",
         "O/U 42.5 (-105.0) (12/2)",
         "O/U 44.5 (-110.0) (8/31)"
