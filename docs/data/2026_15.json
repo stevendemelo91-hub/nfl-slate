@@ -194,9 +194,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -105 (12/8)",
-      "spread_current_raw": -2.5,
+      "spread_current": "-1.5 -110 (12/9)",
+      "spread_current_raw": -1.5,
       "spread_history": [
+        "-2.5 -105 (12/8)",
         "-3.5 -110 (8/31)"
       ],
       "total_current": "O/U 50.5 (-110.0) (12/8)",
@@ -258,9 +259,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -110 (12/8)",
+      "spread_current": "+3.5 -120 (12/9)",
       "spread_current_raw": 3.5,
       "spread_history": [
+        "+3.5 -110 (12/8)",
         "+2.5 +100 (8/31)"
       ],
       "total_current": "O/U 51.5 (-110.0) (12/8)",
@@ -393,8 +395,9 @@
       "spread_history": [
         "-3.0 -110 (8/31)"
       ],
-      "total_current": "O/U 47.5 (-105.0) (12/8)",
+      "total_current": "O/U 47.5 (+100.0) (12/9)",
       "total_history": [
+        "O/U 47.5 (-105.0) (12/8)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -704,8 +707,8 @@
         },
         {
           "team": "ATL",
-          "depth_chart_starter": "Michael Penix Jr.",
-          "normal_starter_used_for_elite_check": "Michael Penix Jr.",
+          "depth_chart_starter": "Andy Dalton",
+          "normal_starter_used_for_elite_check": "Andy Dalton",
           "is_elite_starter": false,
           "backup_starting": false,
           "rookie_starting": false,
@@ -786,9 +789,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -110 (12/8)",
+      "spread_current": "+3.0 -105 (12/9)",
       "spread_current_raw": 3.0,
       "spread_history": [
+        "+3.0 -110 (12/8)",
         "+1.5 -122 (8/31)"
       ],
       "total_current": "O/U 45.5 (-105.0) (12/8)",
@@ -916,9 +920,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+4.5 -105 (12/8)",
-      "spread_current_raw": 4.5,
+      "spread_current": "+3.5 -110 (12/9)",
+      "spread_current_raw": 3.5,
       "spread_history": [
+        "+4.5 -105 (12/8)",
         "+4.5 -110 (8/31)"
       ],
       "total_current": "O/U 43.5 (+100.0) (12/8)",
