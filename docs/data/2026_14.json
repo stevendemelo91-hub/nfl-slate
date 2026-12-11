@@ -13,17 +13,18 @@
       "gameday": "2026-12-10",
       "gametime": "20:15",
       "weekday": "Thursday",
-      "home_win_probability": 0.668,
-      "away_win_probability": 0.332,
+      "home_win_probability": 0.636,
+      "away_win_probability": 0.364,
       "favored": "NE",
-      "raw_strength_score": 0.7,
+      "raw_strength_score": 0.56,
       "feature_breakdown": {
         "rank_coefficient_home": 1.0,
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": -1.0,
         "turnover_coefficient_home": -1.0,
-        "rest_coefficient_home": 1.0
+        "rest_coefficient_home": 1.0,
+        "streak_coefficient_home": 0.5
       },
       "power_rating_implied_spread": 4.67,
       "neutral_site": false,
@@ -136,17 +137,18 @@
         "+6.5 -115 (12/2)",
         "-4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 39.5 (-105.0) (12/9)",
+      "total_current": "O/U 39.5 (-114.0) (12/10)",
       "total_history": [
+        "O/U 39.5 (-105.0) (12/9)",
         "O/U 39.5 (-106.0) (12/9)",
         "O/U 39.5 (-110.0) (12/7)",
         "O/U 39.5 (-105.0) (12/6)",
         "O/U 38.5 (-110.0) (12/2)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 9.0,
+      "away_score": 10.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_TB_BAL",
@@ -199,19 +201,6 @@
       ],
       "home_injuries": [
         {
-          "name": "Calais Campbell",
-          "position": "DT",
-          "status": "DNP (practice) - Not injury related - resting player",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
-            }
-          ],
-          "usage_note": "46% def. snaps"
-        },
-        {
           "name": "Trey Hendrickson",
           "position": "LB",
           "status": "DNP (practice) - Elbow",
@@ -238,19 +227,6 @@
           "usage_note": "64% def. snaps"
         },
         {
-          "name": "Jaylinn Hawkins",
-          "position": "S",
-          "status": "Limited (practice) - Knee",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "94% def. snaps"
-        },
-        {
           "name": "Rashod Bateman",
           "position": "WR",
           "status": "DNP (practice) - Illness",
@@ -264,35 +240,9 @@
           "usage_note": "11% target share (13 gm) &middot; 69% off. snaps"
         },
         {
-          "name": "Bilhal Kone",
-          "position": "CB",
-          "status": "Limited (practice) - Quadricep",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": null
-        },
-        {
           "name": "Tyler Loop",
           "position": "K",
           "status": "Limited (practice) - Groin",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": null
-        },
-        {
-          "name": "Olaivavega Ioane",
-          "position": "G",
-          "status": "Limited (practice) - Hand",
           "trend": [
             {
               "date": "2026-12-10",
@@ -305,17 +255,48 @@
       ],
       "away_injuries": [
         {
+          "name": "A'Shawn Robinson",
+          "position": "DT",
+          "status": "Limited (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "62% def. snaps"
+        },
+        {
           "name": "Chris Godwin Jr.",
           "position": "WR",
-          "status": "DNP (practice) - Shoulder",
+          "status": "Limited (practice) - Shoulder",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "16% target share (9 gm) &middot; 71% off. snaps"
+        },
+        {
+          "name": "Justin Skule",
+          "position": "T",
+          "status": "Limited (practice) - Calf",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "62% off. snaps"
         },
         {
           "name": "Antoine Winfield Jr.",
@@ -331,30 +312,48 @@
           "usage_note": "100% def. snaps"
         },
         {
-          "name": "Calijah Kancey",
-          "position": "DT",
-          "status": "Limited (practice) - Ankle",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "52% def. snaps"
-        },
-        {
           "name": "Cody Mauch",
           "position": "G",
-          "status": "DNP (practice) - Knee",
+          "status": "Limited (practice) - Knee",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "100% off. snaps"
+        },
+        {
+          "name": "Bucky Irving",
+          "position": "RB",
+          "status": "DNP (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "11% target share (9 gm) &middot; 62% off. snaps"
+        },
+        {
+          "name": "Ayden Garnes",
+          "position": "CB",
+          "status": "DNP (practice) - Not injury related - personal matter",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": null
         }
       ],
       "situational_note": "",
@@ -428,12 +427,17 @@
         {
           "name": "Darren Waller",
           "position": "TE",
-          "status": "DNP (practice) - Knee",
+          "status": "Limited (practice) - Knee",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "15% target share (8 gm) &middot; 45% off. snaps"
@@ -465,17 +469,40 @@
           "usage_note": "100% off. snaps"
         },
         {
-          "name": "Chuba Hubbard",
-          "position": "RB",
-          "status": "DNP (practice) - Not injury related - resting player",
+          "name": "Feleipe Franks",
+          "position": "TE",
+          "status": "Limited (practice) - Wrist",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
-          "usage_note": "8% target share (16 gm) &middot; 47% off. snaps"
+          "usage_note": "1% off. snaps"
+        },
+        {
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-10",
+              "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "8% target share (16 gm) &middot; 61% off. snaps"
         },
         {
           "name": "Patrick Jones II",
@@ -502,35 +529,22 @@
             }
           ],
           "usage_note": "94% off. snaps"
-        }
-      ],
-      "away_injuries": [
-        {
-          "name": "Alvin Kamara",
-          "position": "RB",
-          "status": "DNP (practice) - Not injury related - resting player",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
-            }
-          ],
-          "usage_note": "10% target share (11 gm) &middot; 64% off. snaps"
         },
         {
-          "name": "David Edwards",
-          "position": "G",
-          "status": "Limited (practice) - Shoulder",
+          "name": "Devin Lloyd",
+          "position": "LB",
+          "status": "Limited (practice) - Ankle",
           "trend": [
             {
-              "date": "2026-12-10",
+              "date": "2026-12-11",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
             }
           ],
-          "usage_note": "93% off. snaps"
-        },
+          "usage_note": "74% def. snaps"
+        }
+      ],
+      "away_injuries": [
         {
           "name": "Martin Emerson",
           "position": "CB",
@@ -556,19 +570,6 @@
             }
           ],
           "usage_note": null
-        },
-        {
-          "name": "Quincy Riley",
-          "position": "CB",
-          "status": "Limited (practice) - Back",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "54% def. snaps"
         },
         {
           "name": "Tyler Shough",
@@ -693,43 +694,17 @@
           "usage_note": "76% def. snaps"
         },
         {
-          "name": "Tee Higgins",
-          "position": "WR",
-          "status": "Limited (practice) - Hamstring",
+          "name": "B.J. Hill",
+          "position": "DT",
+          "status": "Limited (practice) - Not injury related - resting player",
           "trend": [
             {
-              "date": "2026-12-10",
+              "date": "2026-12-11",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
             }
           ],
-          "usage_note": "16% target share (15 gm) &middot; 81% off. snaps"
-        },
-        {
-          "name": "Joe Burrow",
-          "position": "QB",
-          "status": "Limited (practice) - Ankle",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "88% off. snaps"
-        },
-        {
-          "name": "Demetrius Knight Jr.",
-          "position": "LB",
-          "status": "Limited (practice) - Knee",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "73% def. snaps"
+          "usage_note": "61% def. snaps"
         }
       ],
       "away_injuries": [
@@ -745,32 +720,6 @@
             }
           ],
           "usage_note": "80% def. snaps"
-        },
-        {
-          "name": "Jaylon Moore",
-          "position": "T",
-          "status": "Limited (practice) - Ankle",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "42% off. snaps"
-        },
-        {
-          "name": "Joshua Ezeudu",
-          "position": "G",
-          "status": "Limited (practice) - Foot",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": null
         },
         {
           "name": "Omarr Norman-Lott",
@@ -800,8 +749,9 @@
         "-1.5 -105 (12/2)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 47.5 (-105.0) (12/9)",
+      "total_current": "O/U 47.5 (-108.0) (12/11)",
       "total_history": [
+        "O/U 47.5 (-105.0) (12/9)",
         "O/U 47.5 (-110.0) (12/7)",
         "O/U 48.5 (-108.0) (12/7)",
         "O/U 49.5 (-110.0) (12/4)",
@@ -873,12 +823,17 @@
         {
           "name": "Tytus Howard",
           "position": "T",
-          "status": "DNP (practice) - Knee",
+          "status": "Limited (practice) - Knee",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "95% off. snaps"
@@ -886,12 +841,17 @@
         {
           "name": "Elgton Jenkins",
           "position": "C",
-          "status": "DNP (practice) - Knee",
+          "status": "Limited (practice) - Knee",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "93% off. snaps"
@@ -951,12 +911,17 @@
         {
           "name": "Harold Fannin Jr.",
           "position": "TE",
-          "status": "DNP (practice) - Groin",
+          "status": "Limited (practice) - Groin",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "19% target share (16 gm) &middot; 76% off. snaps"
@@ -964,12 +929,17 @@
         {
           "name": "Mason Graham",
           "position": "DT",
-          "status": "DNP (practice) - Shoulder",
+          "status": "Limited (practice) - Shoulder",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "0% off. snaps &middot; 73% def. snaps"
@@ -1003,12 +973,17 @@
         {
           "name": "Toriano Pride Jr.",
           "position": "CB",
-          "status": "DNP (practice) - Concussion",
+          "status": "Limited (practice) - Concussion",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": null
@@ -1029,19 +1004,6 @@
       ],
       "away_injuries": [
         {
-          "name": "Za'Darius Smith",
-          "position": "DE",
-          "status": "DNP (practice) - Not injury related - resting player",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
-            }
-          ],
-          "usage_note": "38% def. snaps"
-        },
-        {
           "name": "Samson Ebukam",
           "position": "DE",
           "status": "Limited (practice) - Hamstring",
@@ -1053,6 +1015,19 @@
             }
           ],
           "usage_note": "44% def. snaps"
+        },
+        {
+          "name": "Jawaan Taylor",
+          "position": "T",
+          "status": "DNP (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "91% off. snaps"
         },
         {
           "name": "LaCale London",
@@ -1070,12 +1045,17 @@
         {
           "name": "Kyle Pitts",
           "position": "TE",
-          "status": "Limited (practice) - Foot",
+          "status": "DNP (practice) - Foot",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
             }
           ],
           "usage_note": "21% target share (17 gm) &middot; 88% off. snaps"
@@ -1120,14 +1100,37 @@
           "usage_note": "19% def. snaps"
         },
         {
+          "name": "Matthew Bergeron",
+          "position": "G",
+          "status": "Limited (practice) - Back",
+          "trend": [
+            {
+              "date": "2026-12-10",
+              "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "93% off. snaps"
+        },
+        {
           "name": "Gervon Dexter Sr.",
           "position": "DT",
-          "status": "Limited (practice) - Knee",
+          "status": "DNP (practice) - Knee",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
             }
           ],
           "usage_note": "63% def. snaps"
@@ -1159,12 +1162,38 @@
           "usage_note": "6% target share (3 gm) &middot; 14% off. snaps"
         },
         {
+          "name": "Cameron Williams",
+          "position": "T",
+          "status": "DNP (practice) - Illness",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "80% off. snaps"
+        },
+        {
           "name": "Zachariah Branch",
           "position": "WR",
           "status": "Limited (practice) - Hamstring",
           "trend": [
             {
               "date": "2026-12-10",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Kendal Daniels",
+          "position": "LB",
+          "status": "Limited (practice) - Achilles",
+          "trend": [
+            {
+              "date": "2026-12-11",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
             }
@@ -1187,8 +1216,9 @@
         "-3.5 -116 (12/6)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 35.5 (-115.0) (12/8)",
+      "total_current": "O/U 36.5 (-106.0) (12/10)",
       "total_history": [
+        "O/U 35.5 (-115.0) (12/8)",
         "O/U 36.5 (-110.0) (12/6)",
         "O/U 40.5 (-105.0) (12/4)",
         "O/U 40.5 (-115.0) (12/2)",
@@ -1243,6 +1273,19 @@
         }
       ],
       "home_injuries": [
+        {
+          "name": "Joe Bachie",
+          "position": "LB",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "17% def. snaps"
+        },
         {
           "name": "Penei Sewell",
           "position": "T",
@@ -1313,28 +1356,33 @@
         {
           "name": "John Franklin-Myers",
           "position": "DE",
-          "status": "DNP (practice) - Back",
+          "status": "Limited (practice) - Back",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "47% def. snaps"
         },
         {
-          "name": "Terrell Burgess",
-          "position": "S",
-          "status": "Limited (practice) - Knee",
+          "name": "Tony Pollard",
+          "position": "RB",
+          "status": "DNP (practice) - Not injury related - resting player",
           "trend": [
             {
-              "date": "2026-12-10",
+              "date": "2026-12-11",
               "report_status": null,
-              "practice_status": "Limited Participation in Practice"
+              "practice_status": "Did Not Participate In Practice"
             }
           ],
-          "usage_note": "11% def. snaps"
+          "usage_note": "7% target share (15 gm) &middot; 62% off. snaps"
         },
         {
           "name": "Dan Moore Jr.",
@@ -1348,6 +1396,19 @@
             }
           ],
           "usage_note": "95% off. snaps"
+        },
+        {
+          "name": "Cordale Flott",
+          "position": "CB",
+          "status": "DNP (practice) - Illness",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "85% def. snaps"
         },
         {
           "name": "Truman Jones",
@@ -1374,19 +1435,6 @@
             }
           ],
           "usage_note": "46% off. snaps"
-        },
-        {
-          "name": "Jackson Slater",
-          "position": "G",
-          "status": "Limited (practice) - Foot",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "5% off. snaps"
         }
       ],
       "situational_note": "",
@@ -1403,8 +1451,9 @@
         "-11.5 -115 (12/2)",
         "-7.5 -110 (8/31)"
       ],
-      "total_current": "O/U 54.5 (-105.0) (12/9)",
+      "total_current": "O/U 53.5 (-110.0) (12/10)",
       "total_history": [
+        "O/U 54.5 (-105.0) (12/9)",
         "O/U 54.5 (-110.0) (12/9)",
         "O/U 55.5 (+100.0) (12/7)",
         "O/U 55.5 (-110.0) (12/7)",
@@ -1638,8 +1687,9 @@
         "+15.5 +100 (12/2)",
         "+5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-115.0) (12/9)",
+      "total_current": "O/U 40.5 (-114.0) (12/10)",
       "total_history": [
+        "O/U 40.5 (-115.0) (12/9)",
         "O/U 42.5 (-110.0) (12/8)",
         "O/U 43.5 (-104.0) (12/7)",
         "O/U 42.5 (-110.0) (12/7)",
@@ -1866,19 +1916,6 @@
           "usage_note": "18% target share (16 gm) &middot; 85% off. snaps"
         },
         {
-          "name": "Jordan Mailata",
-          "position": "T",
-          "status": "Limited (practice) - Ankle",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "98% off. snaps"
-        },
-        {
           "name": "Marcus Epps",
           "position": "S",
           "status": "Limited (practice) - Foot",
@@ -1905,17 +1942,17 @@
           "usage_note": "22% target share (18 gm) &middot; 85% off. snaps"
         },
         {
-          "name": "Elijah Moore",
-          "position": "WR",
-          "status": "DNP (practice) - Illness",
+          "name": "Landon Dickerson",
+          "position": "G",
+          "status": "Limited (practice) - Knee",
           "trend": [
             {
-              "date": "2026-12-10",
+              "date": "2026-12-11",
               "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
+              "practice_status": "Limited Participation in Practice"
             }
           ],
-          "usage_note": "6% target share (9 gm) &middot; 30% off. snaps"
+          "usage_note": "90% off. snaps"
         },
         {
           "name": "Riq Woolen",
@@ -1955,19 +1992,6 @@
             }
           ],
           "usage_note": "26% def. snaps"
-        },
-        {
-          "name": "Jalyx Hunt",
-          "position": "LB",
-          "status": "Limited (practice) - Shoulder",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "61% def. snaps"
         },
         {
           "name": "Jeremiah Trotter Jr.",
@@ -2024,6 +2048,19 @@
       ],
       "away_injuries": [
         {
+          "name": "Grover Stewart",
+          "position": "DT",
+          "status": "DNP (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "59% def. snaps"
+        },
+        {
           "name": "Arden Key",
           "position": "DE",
           "status": "DNP (practice) - Ankle",
@@ -2035,6 +2072,24 @@
             }
           ],
           "usage_note": "59% def. snaps"
+        },
+        {
+          "name": "Andrew Ogletree",
+          "position": "TE",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-10",
+              "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "5% target share (4 gm) &middot; 24% off. snaps"
         },
         {
           "name": "Will Mallory",
@@ -2052,12 +2107,17 @@
         {
           "name": "Seth McGowan",
           "position": "RB",
-          "status": "Limited (practice) - Hamstring",
+          "status": "DNP (practice) - Hamstring",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
             }
           ],
           "usage_note": null
@@ -2068,9 +2128,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -110 (12/9)",
-      "spread_current_raw": -2.5,
+      "spread_current": "-3.0 -105 (12/10)",
+      "spread_current_raw": -3.0,
       "spread_history": [
+        "-2.5 -110 (12/9)",
         "-2.5 -115 (12/8)",
         "-3.0 -112 (12/8)",
         "-3.0 -115 (12/7)",
@@ -2078,8 +2139,9 @@
         "-3.5 -110 (12/2)",
         "-5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-105.0) (12/9)",
+      "total_current": "O/U 41.5 (-115.0) (12/10)",
       "total_history": [
+        "O/U 42.5 (-105.0) (12/9)",
         "O/U 41.5 (-105.0) (12/8)",
         "O/U 41.5 (-116.0) (12/7)",
         "O/U 42.5 (-115.0) (12/7)",
@@ -2148,27 +2210,19 @@
           "usage_note": "18% target share (21 gm) &middot; 54% off. snaps &middot; 1% def. snaps"
         },
         {
-          "name": "Lucas Patrick",
-          "position": "C",
-          "status": "Limited (practice) - Back",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "7% off. snaps"
-        },
-        {
           "name": "Frankie Luvu",
           "position": "LB",
-          "status": "DNP (practice) - Illness",
+          "status": "Limited (practice) - Illness",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "97% def. snaps"
@@ -2187,30 +2241,35 @@
           "usage_note": "63% def. snaps"
         },
         {
+          "name": "Charles Omenihu",
+          "position": "DE",
+          "status": "Limited (practice) - Calf",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "55% def. snaps"
+        },
+        {
           "name": "Amik Robertson",
           "position": "CB",
-          "status": "DNP (practice) - Ankle",
+          "status": "Limited (practice) - Ankle",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "75% def. snaps"
-        },
-        {
-          "name": "Sam Cosmi",
-          "position": "G",
-          "status": "DNP (practice) - Knee",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
-            }
-          ],
-          "usage_note": "97% off. snaps"
         },
         {
           "name": "Luke McCaffrey",
@@ -2228,28 +2287,20 @@
         {
           "name": "Jordan Magee",
           "position": "LB",
-          "status": "Limited (practice) - Ankle",
+          "status": "DNP (practice) - Ankle",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
             }
           ],
           "usage_note": "32% def. snaps"
-        },
-        {
-          "name": "Jayden Daniels",
-          "position": "QB",
-          "status": "Limited (practice) - Ankle",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "90% off. snaps"
         },
         {
           "name": "Esa Pole",
@@ -2280,6 +2331,19 @@
       ],
       "away_injuries": [
         {
+          "name": "Danielle Hunter",
+          "position": "DE",
+          "status": "Limited (practice) - Hamstring",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "70% def. snaps"
+        },
+        {
           "name": "Trent Brown",
           "position": "T",
           "status": "DNP (practice) - Finger",
@@ -2293,6 +2357,19 @@
           "usage_note": "99% off. snaps"
         },
         {
+          "name": "Jake Hansen",
+          "position": "LB",
+          "status": "DNP (practice) - Back",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "1% def. snaps"
+        },
+        {
           "name": "Kayshon Boutte",
           "position": "WR",
           "status": "DNP (practice) - Hip",
@@ -2304,6 +2381,32 @@
             }
           ],
           "usage_note": "11% target share (18 gm) &middot; 68% off. snaps"
+        },
+        {
+          "name": "Tank Dell",
+          "position": "WR",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Aireontae Ersery",
+          "position": "T",
+          "status": "DNP (practice) - Groin",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "99% off. snaps"
         }
       ],
       "situational_note": "",
@@ -2382,16 +2485,175 @@
           "depth_chart_conflict": null
         }
       ],
-      "home_injuries": [],
-      "away_injuries": [],
+      "home_injuries": [
+        {
+          "name": "Maxx Crosby",
+          "position": "DE",
+          "status": "Limited (practice) - Back",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "95% def. snaps"
+        },
+        {
+          "name": "Darrell Luter Jr.",
+          "position": "CB",
+          "status": "DNP (practice) - Hamstring",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "22% def. snaps"
+        },
+        {
+          "name": "Brock Bowers",
+          "position": "TE",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "20% target share (12 gm) &middot; 86% off. snaps"
+        },
+        {
+          "name": "JJ Pegues",
+          "position": "DT",
+          "status": "DNP (practice) - Elbow",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "24% def. snaps"
+        }
+      ],
+      "away_injuries": [
+        {
+          "name": "Bud Dupree",
+          "position": "DE",
+          "status": "DNP (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "40% def. snaps"
+        },
+        {
+          "name": "David Njoku",
+          "position": "TE",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "11% target share (11 gm) &middot; 64% off. snaps"
+        },
+        {
+          "name": "Teair Tart",
+          "position": "DT",
+          "status": "Limited (practice) - Illness",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "48% def. snaps"
+        },
+        {
+          "name": "Daiyan Henley",
+          "position": "LB",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "97% def. snaps"
+        },
+        {
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "6% target share (12 gm) &middot; 57% off. snaps"
+        },
+        {
+          "name": "Theo Wease Jr.",
+          "position": "WR",
+          "status": "DNP (practice) - Groin",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "12% target share (3 gm) &middot; 32% off. snaps"
+        },
+        {
+          "name": "Tre Harris",
+          "position": "WR",
+          "status": "Limited (practice) - Back",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "8% target share (17 gm) &middot; 49% off. snaps"
+        },
+        {
+          "name": "Travis Burke",
+          "position": "T",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        }
+      ],
       "situational_note": "",
       "player_impact_entries": {
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -120 (12/9)",
-      "spread_current_raw": -2.5,
+      "spread_current": "-3.0 -110 (12/10)",
+      "spread_current_raw": -3.0,
       "spread_history": [
+        "-2.5 -120 (12/9)",
         "-3.0 -105 (12/8)",
         "-3.5 +100 (12/7)",
         "-3.5 -114 (12/7)",
@@ -2458,7 +2720,125 @@
           "depth_chart_conflict": null
         }
       ],
-      "home_injuries": [],
+      "home_injuries": [
+        {
+          "name": "Michael Dickson",
+          "position": "P",
+          "status": "DNP (practice) - Not injury related - personal matter",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Quenton Nelson",
+          "position": "G",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "97% off. snaps"
+        },
+        {
+          "name": "Ernest Jones",
+          "position": "LB",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "93% def. snaps"
+        },
+        {
+          "name": "Irvin Charles",
+          "position": "WR",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Abraham Lucas",
+          "position": "T",
+          "status": "DNP (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "100% off. snaps"
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "status": "DNP (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "32% target share (20 gm) &middot; 77% off. snaps"
+        },
+        {
+          "name": "Patrick O'Connell",
+          "position": "LB",
+          "status": "Limited (practice) - Toe",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "8% def. snaps"
+        },
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "status": "DNP (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "6% target share (10 gm) &middot; 30% off. snaps"
+        },
+        {
+          "name": "Nehemiah Pritchett",
+          "position": "CB",
+          "status": "Limited (practice) - Hamstring",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "7% def. snaps"
+        }
+      ],
       "away_injuries": [
         {
           "name": "Jermaine Eluemunor",
@@ -2472,19 +2852,6 @@
             }
           ],
           "usage_note": "100% off. snaps"
-        },
-        {
-          "name": "Tavierre Thomas",
-          "position": "S",
-          "status": "Limited (practice) - Hamstring",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "2% def. snaps"
         },
         {
           "name": "Malik Nabers",
@@ -2513,6 +2880,24 @@
           "usage_note": "11% target share (13 gm) &middot; 55% off. snaps"
         },
         {
+          "name": "Tyler Nubin",
+          "position": "S",
+          "status": "Limited (practice) - Foot",
+          "trend": [
+            {
+              "date": "2026-12-10",
+              "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "92% def. snaps"
+        },
+        {
           "name": "Abdul Carter",
           "position": "LB",
           "status": "Limited (practice) - Neck",
@@ -2528,12 +2913,17 @@
         {
           "name": "Cam Skattebo",
           "position": "RB",
-          "status": "DNP (practice) - Calf",
+          "status": "Limited (practice) - Calf",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "11% target share (8 gm) &middot; 52% off. snaps"
@@ -2541,23 +2931,15 @@
         {
           "name": "Colton Hood",
           "position": "CB",
-          "status": "DNP (practice) - Concussion",
+          "status": "Limited (practice) - Concussion",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
-            }
-          ],
-          "usage_note": null
-        },
-        {
-          "name": "Francis Mauigoa",
-          "position": "T",
-          "status": "Limited (practice) - Neck",
-          "trend": [
+            },
             {
-              "date": "2026-12-10",
+              "date": "2026-12-11",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
             }
@@ -2570,16 +2952,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-7.0 -110 (12/8)",
-      "spread_current_raw": -7.0,
+      "spread_current": "-7.5 -115 (12/11)",
+      "spread_current_raw": -7.5,
       "spread_history": [
+        "-7.5 +100 (12/10)",
+        "-7.0 -110 (12/8)",
         "-6.5 -120 (12/7)",
         "-7.0 -105 (12/7)",
         "-7.0 -104 (12/2)",
         "-7.5 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-108.0) (12/9)",
+      "total_current": "O/U 39.5 (-115.0) (12/11)",
       "total_history": [
+        "O/U 40.5 (-108.0) (12/9)",
         "O/U 40.5 (-114.0) (12/8)",
         "O/U 40.5 (-105.0) (12/7)",
         "O/U 40.5 (-110.0) (12/7)",
@@ -2665,12 +3050,17 @@
         {
           "name": "Deebo Samuel Sr.",
           "position": "WR",
-          "status": "DNP (practice) - Shoulder",
+          "status": "Limited (practice) - Shoulder",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "22% target share (16 gm) &middot; 72% off. snaps"
@@ -2730,53 +3120,19 @@
           "usage_note": "82% def. snaps"
         },
         {
-          "name": "Coleman Shelton",
-          "position": "C",
-          "status": "Limited (practice) - Hamstring",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "99% off. snaps"
-        },
-        {
-          "name": "Kam Curl",
-          "position": "S",
+          "name": "Kyren Williams",
+          "position": "RB",
           "status": "Limited (practice) - Toe",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
               "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "99% def. snaps"
-        },
-        {
-          "name": "Tutu Atwell",
-          "position": "WR",
-          "status": "DNP (practice) - Illness",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
-            }
-          ],
-          "usage_note": "5% target share (8 gm) &middot; 27% off. snaps"
-        },
-        {
-          "name": "Kyren Williams",
-          "position": "RB",
-          "status": "DNP (practice) - Toe",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
             }
           ],
           "usage_note": "8% target share (19 gm) &middot; 67% off. snaps"
@@ -2883,12 +3239,17 @@
         {
           "name": "Aaron Banks",
           "position": "G",
-          "status": "DNP (practice) - Elbow",
+          "status": "Limited (practice) - Elbow",
           "trend": [
             {
               "date": "2026-12-10",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "84% off. snaps"
@@ -3000,19 +3361,6 @@
       ],
       "away_injuries": [
         {
-          "name": "Dion Dawkins",
-          "position": "T",
-          "status": "DNP (practice) - Not injury related - personal matter",
-          "trend": [
-            {
-              "date": "2026-12-10",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
-            }
-          ],
-          "usage_note": "98% off. snaps"
-        },
-        {
           "name": "Greg Rousseau",
           "position": "LB",
           "status": "DNP (practice) - Knee",
@@ -3042,8 +3390,9 @@
         "+3.0 -110 (12/2)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 49.5 (-110.0) (12/9)",
+      "total_current": "O/U 50.5 (-115.0) (12/11)",
       "total_history": [
+        "O/U 49.5 (-110.0) (12/9)",
         "O/U 49.5 (-105.0) (12/9)",
         "O/U 49.5 (+100.0) (12/7)",
         "O/U 49.5 (-110.0) (12/7)",
@@ -3099,8 +3448,218 @@
           "depth_chart_conflict": null
         }
       ],
-      "home_injuries": [],
-      "away_injuries": [],
+      "home_injuries": [
+        {
+          "name": "Dennis Gardeck",
+          "position": "LB",
+          "status": "Limited (practice) - Neck",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "39% def. snaps"
+        },
+        {
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "20% target share (17 gm) &middot; 86% off. snaps"
+        },
+        {
+          "name": "Quintin Morris",
+          "position": "TE",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "6% target share (5 gm) &middot; 22% off. snaps"
+        },
+        {
+          "name": "Cole Van Lanen",
+          "position": "T",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "60% off. snaps"
+        },
+        {
+          "name": "Antonio Johnson",
+          "position": "S",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "60% def. snaps"
+        },
+        {
+          "name": "Parker Washington",
+          "position": "WR",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "19% target share (16 gm) &middot; 62% off. snaps"
+        },
+        {
+          "name": "Caleb Ransaw",
+          "position": "S",
+          "status": "Limited (practice) - Concussion",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Jalen McLeod",
+          "position": "LB",
+          "status": "Limited (practice) - Concussion",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "4% target share (10 gm) &middot; 22% off. snaps"
+        }
+      ],
+      "away_injuries": [
+        {
+          "name": "Jalen Ramsey",
+          "position": "CB",
+          "status": "Limited (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "1% off. snaps &middot; 95% def. snaps"
+        },
+        {
+          "name": "Robert Tonyan",
+          "position": "TE",
+          "status": "DNP (practice) - Illness",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "2% target share (1 gm) &middot; 11% off. snaps"
+        },
+        {
+          "name": "Rico Dowdle",
+          "position": "RB",
+          "status": "Limited (practice) - Concussion",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "10% target share (17 gm) &middot; 55% off. snaps"
+        },
+        {
+          "name": "Brandin Echols",
+          "position": "CB",
+          "status": "DNP (practice) - Quadricep",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "47% def. snaps"
+        },
+        {
+          "name": "Darnell Washington",
+          "position": "TE",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "10% target share (13 gm) &middot; 57% off. snaps"
+        },
+        {
+          "name": "Jack Sawyer",
+          "position": "LB",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "25% def. snaps"
+        },
+        {
+          "name": "Donte Kent",
+          "position": "CB",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-11",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        }
+      ],
       "situational_note": "",
       "player_impact_entries": {
         "home": [],
@@ -3114,8 +3673,9 @@
         "-6.5 -110 (12/2)",
         "-3.0 -110 (8/31)"
       ],
-      "total_current": "O/U 39.5 (+100.0) (12/9)",
+      "total_current": "O/U 38.5 (-110.0) (12/11)",
       "total_history": [
+        "O/U 39.5 (+100.0) (12/9)",
         "O/U 39.5 (-105.0) (12/9)",
         "O/U 40.5 (-105.0) (12/8)",
         "O/U 40.5 (-115.0) (12/7)",

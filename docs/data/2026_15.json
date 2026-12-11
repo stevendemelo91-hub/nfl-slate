@@ -125,9 +125,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+7.5 +100 (12/8)",
+      "spread_current": "+7.5 -110 (12/10)",
       "spread_current_raw": 7.5,
       "spread_history": [
+        "+7.5 +100 (12/8)",
         "-1.5 -110 (8/31)"
       ],
       "total_current": "O/U 40.5 (-110.0) (12/8)",
@@ -145,12 +146,11 @@
       "gameday": "2026-12-19",
       "gametime": "20:20",
       "weekday": "Saturday",
-      "home_win_probability": 0.684,
-      "away_win_probability": 0.316,
+      "home_win_probability": 0.659,
+      "away_win_probability": 0.341,
       "favored": "BUF",
-      "raw_strength_score": 0.77,
+      "raw_strength_score": 0.66,
       "feature_breakdown": {
-        "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": 1.0,
@@ -200,8 +200,9 @@
         "-2.5 -105 (12/8)",
         "-3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 50.5 (-110.0) (12/8)",
+      "total_current": "O/U 52.5 (-105.0) (12/10)",
       "total_history": [
+        "O/U 50.5 (-110.0) (12/8)",
         "O/U 51.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -259,9 +260,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -120 (12/9)",
+      "spread_current": "+3.5 -115 (12/11)",
       "spread_current_raw": 3.5,
       "spread_history": [
+        "+3.5 -120 (12/9)",
         "+3.5 -110 (12/8)",
         "+2.5 +100 (8/31)"
       ],
@@ -395,8 +397,9 @@
       "spread_history": [
         "-3.0 -110 (8/31)"
       ],
-      "total_current": "O/U 47.5 (+100.0) (12/9)",
+      "total_current": "O/U 47.5 (-105.0) (12/11)",
       "total_history": [
+        "O/U 47.5 (+100.0) (12/9)",
         "O/U 47.5 (-105.0) (12/8)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
@@ -920,9 +923,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -110 (12/9)",
-      "spread_current_raw": 3.5,
+      "spread_current": "+4.5 -115 (12/11)",
+      "spread_current_raw": 4.5,
       "spread_history": [
+        "+3.5 -110 (12/9)",
         "+4.5 -105 (12/8)",
         "+4.5 -110 (8/31)"
       ],
@@ -987,9 +991,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -110 (12/8)",
+      "spread_current": "-2.5 -105 (12/11)",
       "spread_current_raw": -2.5,
       "spread_history": [
+        "-2.5 -110 (12/8)",
         "+1.5 -110 (8/31)"
       ],
       "total_current": "O/U 45.5 (-115.0) (12/8)",
@@ -1007,10 +1012,10 @@
       "gameday": "2026-12-21",
       "gametime": "20:15",
       "weekday": "Monday",
-      "home_win_probability": 0.683,
-      "away_win_probability": 0.317,
+      "home_win_probability": 0.713,
+      "away_win_probability": 0.287,
       "favored": "KC",
-      "raw_strength_score": 0.77,
+      "raw_strength_score": 0.91,
       "feature_breakdown": {
         "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
@@ -1018,7 +1023,6 @@
         "ypp_def_coefficient_home": 1.0,
         "turnover_coefficient_home": 1.0,
         "road_trip_coefficient_home": 1.0,
-        "streak_coefficient_home": 0.5,
         "stakes_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 3.25,
@@ -1054,9 +1058,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-9.5 -115 (12/8)",
+      "spread_current": "-9.5 -120 (12/11)",
       "spread_current_raw": -9.5,
       "spread_history": [
+        "-9.5 -115 (12/8)",
         "-2.5 -110 (8/31)"
       ],
       "total_current": "O/U 42.5 (-105.0) (12/8)",
