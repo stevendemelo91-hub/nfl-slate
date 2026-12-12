@@ -61,9 +61,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+13.5 +100 (12/8)",
+      "spread_current": "+13.5 -110 (12/12)",
       "spread_current_raw": 13.5,
       "spread_history": [
+        "+13.5 +100 (12/8)",
         "-2.5 -110 (8/31)"
       ],
       "total_current": "O/U 46.5 (-115.0) (12/8)",
@@ -462,9 +463,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 +100 (12/8)",
+      "spread_current": "-3.0 -105 (12/12)",
       "spread_current_raw": -3.0,
       "spread_history": [
+        "-3.0 +100 (12/8)",
         "-4.5 -110 (8/31)"
       ],
       "total_current": "O/U 41.5 (-105.0) (12/8)",
@@ -991,14 +993,16 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -105 (12/11)",
-      "spread_current_raw": -2.5,
+      "spread_current": "-1.5 -115 (12/12)",
+      "spread_current_raw": -1.5,
       "spread_history": [
+        "-2.5 -105 (12/11)",
         "-2.5 -110 (12/8)",
         "+1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 45.5 (-115.0) (12/8)",
+      "total_current": "O/U 45.5 (-105.0) (12/12)",
       "total_history": [
+        "O/U 45.5 (-115.0) (12/8)",
         "O/U 46.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -1064,8 +1068,9 @@
         "-9.5 -115 (12/8)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-105.0) (12/8)",
+      "total_current": "O/U 41.5 (+100.0) (12/12)",
       "total_history": [
+        "O/U 42.5 (-105.0) (12/8)",
         "O/U 45.5 (-110.0) (8/31)"
       ],
       "home_score": null,
