@@ -157,10 +157,10 @@
       "gameday": "2026-12-13",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.419,
-      "away_win_probability": 0.581,
+      "home_win_probability": 0.385,
+      "away_win_probability": 0.615,
       "favored": "TB",
-      "raw_strength_score": -0.33,
+      "raw_strength_score": -0.47,
       "feature_breakdown": {
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": 1.0,
@@ -168,7 +168,7 @@
         "turnover_coefficient_home": -1.0,
         "rest_coefficient_home": 1.0,
         "road_trip_coefficient_home": 0.5,
-        "streak_coefficient_home": 0.5,
+        "streak_coefficient_home": 1.0,
         "qb_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 8.05,
@@ -439,9 +439,9 @@
         "O/U 44.5 (-105.0) (12/2)",
         "O/U 48.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 32.0,
+      "away_score": 33.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_NO_CAR",
@@ -696,9 +696,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-5.5 -110 (12/7)",
+      "spread_current": "-5.5 -115 (12/13)",
       "spread_current_raw": -5.5,
       "spread_history": [
+        "-5.5 -110 (12/7)",
         "-5.5 -115 (12/7)",
         "-6.5 -115 (12/4)",
         "-6.5 -105 (12/2)",
@@ -712,9 +713,9 @@
         "O/U 45.5 (-105.0) (12/2)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 52.0,
+      "away_score": 35.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_KC_CIN",
@@ -854,17 +855,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+2.5 -105 (12/7)",
+      "spread_current": "+2.5 -108 (12/13)",
       "spread_current_raw": 2.5,
       "spread_history": [
+        "+2.5 -105 (12/7)",
         "+1.5 -112 (12/7)",
         "-1.5 -110 (12/4)",
         "-1.5 +100 (12/4)",
         "-1.5 -105 (12/2)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 48.5 (-104.0) (12/12)",
+      "total_current": "O/U 48.5 (-112.0) (12/13)",
       "total_history": [
+        "O/U 48.5 (-104.0) (12/12)",
         "O/U 47.5 (-108.0) (12/11)",
         "O/U 47.5 (-105.0) (12/9)",
         "O/U 47.5 (-110.0) (12/7)",
@@ -873,9 +876,9 @@
         "O/U 50.5 (+100.0) (12/2)",
         "O/U 48.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 30.0,
+      "away_score": 20.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_ATL_CLE",
@@ -884,16 +887,16 @@
       "gameday": "2026-12-13",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.658,
-      "away_win_probability": 0.342,
+      "home_win_probability": 0.689,
+      "away_win_probability": 0.311,
       "favored": "CLE",
-      "raw_strength_score": 0.66,
+      "raw_strength_score": 0.8,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
         "turnover_coefficient_home": 1.0,
-        "streak_coefficient_home": -0.5
+        "streak_coefficient_home": -1.0
       },
       "power_rating_implied_spread": -1.08,
       "neutral_site": false,
@@ -1223,8 +1226,9 @@
         "-3.5 -116 (12/6)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 35.5 (-112.0) (12/12)",
+      "total_current": "O/U 35.5 (-115.0) (12/13)",
       "total_history": [
+        "O/U 35.5 (-112.0) (12/12)",
         "O/U 36.5 (-106.0) (12/10)",
         "O/U 35.5 (-115.0) (12/8)",
         "O/U 36.5 (-110.0) (12/6)",
@@ -1232,9 +1236,9 @@
         "O/U 40.5 (-115.0) (12/2)",
         "O/U 40.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 27.0,
+      "away_score": 13.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_TEN_DET",
@@ -1243,16 +1247,17 @@
       "gameday": "2026-12-13",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.744,
-      "away_win_probability": 0.256,
+      "home_win_probability": 0.77,
+      "away_win_probability": 0.23,
       "favored": "DET",
-      "raw_strength_score": 1.07,
+      "raw_strength_score": 1.21,
       "feature_breakdown": {
         "rank_coefficient_home": 1.0,
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": 1.0,
-        "turnover_coefficient_home": 1.0
+        "turnover_coefficient_home": 1.0,
+        "streak_coefficient_home": -0.5
       },
       "power_rating_implied_spread": 7.17,
       "neutral_site": false,
@@ -1562,9 +1567,9 @@
         "O/U 55.5 (-110.0) (12/2)",
         "O/U 47.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 31.0,
+      "away_score": 24.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_CHI_MIA",
@@ -1837,9 +1842,9 @@
         "O/U 43.5 (-115.0) (12/2)",
         "O/U 46.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 23.0,
+      "away_score": 29.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_DEN_NYJ",
@@ -1848,10 +1853,10 @@
       "gameday": "2026-12-13",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.591,
-      "away_win_probability": 0.409,
+      "home_win_probability": 0.522,
+      "away_win_probability": 0.478,
       "favored": "NYJ",
-      "raw_strength_score": 0.37,
+      "raw_strength_score": 0.09,
       "feature_breakdown": {
         "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": -1.0,
@@ -1860,7 +1865,7 @@
         "turnover_coefficient_home": -1.0,
         "rest_coefficient_home": 1.0,
         "road_trip_coefficient_home": 0.5,
-        "streak_coefficient_home": -0.5
+        "streak_coefficient_home": 0.5
       },
       "power_rating_implied_spread": -5.33,
       "neutral_site": false,
@@ -2025,9 +2030,9 @@
         "O/U 42.5 (-120.0) (12/2)",
         "O/U 39.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 22.0,
+      "away_score": 24.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_IND_PHI",
@@ -2036,17 +2041,17 @@
       "gameday": "2026-12-13",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.588,
-      "away_win_probability": 0.412,
+      "home_win_probability": 0.518,
+      "away_win_probability": 0.482,
       "favored": "PHI",
-      "raw_strength_score": 0.36,
+      "raw_strength_score": 0.07,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
         "rest_coefficient_home": -1.0,
         "road_trip_coefficient_home": 1.0,
-        "streak_coefficient_home": -0.5
+        "streak_coefficient_home": 0.5
       },
       "power_rating_implied_spread": 5.67,
       "neutral_site": false,
@@ -2398,9 +2403,9 @@
         "O/U 42.5 (-110.0) (12/2)",
         "O/U 46.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 0.0,
+      "away_score": 27.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_HOU_WAS",
@@ -2409,15 +2414,16 @@
       "gameday": "2026-12-13",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.469,
-      "away_win_probability": 0.531,
-      "favored": "HOU",
-      "raw_strength_score": -0.13,
+      "home_win_probability": 0.504,
+      "away_win_probability": 0.496,
+      "favored": "WAS",
+      "raw_strength_score": 0.02,
       "feature_breakdown": {
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": -1.0,
-        "road_trip_coefficient_home": 1.5
+        "road_trip_coefficient_home": 1.5,
+        "streak_coefficient_home": -0.5
       },
       "power_rating_implied_spread": -2.58,
       "neutral_site": false,
@@ -2708,9 +2714,9 @@
         "O/U 46.5 (-110.0) (12/2)",
         "O/U 44.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 22.0,
+      "away_score": 19.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_LAC_LV",
@@ -2719,18 +2725,17 @@
       "gameday": "2026-12-13",
       "gametime": "16:05",
       "weekday": "Sunday",
-      "home_win_probability": 0.723,
-      "away_win_probability": 0.277,
+      "home_win_probability": 0.694,
+      "away_win_probability": 0.306,
       "favored": "LV",
-      "raw_strength_score": 0.96,
+      "raw_strength_score": 0.82,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": -1.0,
         "turnover_coefficient_home": 1.0,
         "rest_coefficient_home": 1.0,
-        "road_trip_coefficient_home": 1.5,
-        "streak_coefficient_home": -0.5
+        "road_trip_coefficient_home": 1.5
       },
       "power_rating_implied_spread": -5.58,
       "neutral_site": false,
@@ -2924,9 +2929,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 -112 (12/12)",
+      "spread_current": "-3.0 -115 (12/13)",
       "spread_current_raw": -3.0,
       "spread_history": [
+        "-3.0 -112 (12/12)",
         "-3.0 -110 (12/10)",
         "-2.5 -120 (12/9)",
         "-3.0 -105 (12/8)",
@@ -2944,9 +2950,9 @@
         "O/U 43.5 (-115.0) (12/7)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 18.0,
+      "away_score": 41.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_NYG_SEA",
@@ -2955,10 +2961,10 @@
       "gameday": "2026-12-13",
       "gametime": "16:25",
       "weekday": "Sunday",
-      "home_win_probability": 0.744,
-      "away_win_probability": 0.256,
+      "home_win_probability": 0.794,
+      "away_win_probability": 0.206,
       "favored": "SEA",
-      "raw_strength_score": 1.07,
+      "raw_strength_score": 1.35,
       "feature_breakdown": {
         "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
@@ -2966,6 +2972,7 @@
         "ypp_def_coefficient_home": 1.0,
         "rest_coefficient_home": -0.5,
         "road_trip_coefficient_home": 0.5,
+        "streak_coefficient_home": -1.0,
         "qb_coefficient_home": 1.0
       },
       "power_rating_implied_spread": 7.75,
@@ -3219,9 +3226,9 @@
         "O/U 41.5 (-105.0) (12/2)",
         "O/U 45.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 38.0,
+      "away_score": 10.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_LA_SF",
@@ -3230,17 +3237,17 @@
       "gameday": "2026-12-13",
       "gametime": "16:25",
       "weekday": "Sunday",
-      "home_win_probability": 0.669,
-      "away_win_probability": 0.331,
+      "home_win_probability": 0.699,
+      "away_win_probability": 0.301,
       "favored": "SF",
-      "raw_strength_score": 0.7,
+      "raw_strength_score": 0.84,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": -1.0,
         "rest_coefficient_home": -0.5,
         "road_trip_coefficient_home": -0.5,
-        "streak_coefficient_home": -0.5
+        "streak_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 0.17,
       "neutral_site": false,
@@ -3476,9 +3483,9 @@
         "O/U 47.5 (-105.0) (12/2)",
         "O/U 49.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 27.0,
+      "away_score": 12.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_BUF_GB",
@@ -3781,9 +3788,9 @@
         "O/U 46.5 (-115.0) (12/2)",
         "O/U 49.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 37.0,
+      "away_score": 40.0,
+      "is_final": true
     },
     {
       "game_id": "2026_14_PIT_JAX",
@@ -3988,9 +3995,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-6.5 -114 (12/12)",
+      "spread_current": "-6.5 -105 (12/14)",
       "spread_current_raw": -6.5,
       "spread_history": [
+        "-6.5 -114 (12/12)",
         "-6.5 -115 (12/12)",
         "-6.5 -112 (12/9)",
         "-6.5 -110 (12/8)",
@@ -3998,8 +4006,9 @@
         "-6.5 -110 (12/2)",
         "-3.0 -110 (8/31)"
       ],
-      "total_current": "O/U 37.5 (-120.0) (12/12)",
+      "total_current": "O/U 37.5 (-110.0) (12/13)",
       "total_history": [
+        "O/U 37.5 (-120.0) (12/12)",
         "O/U 38.5 (-105.0) (12/12)",
         "O/U 38.5 (-110.0) (12/11)",
         "O/U 39.5 (+100.0) (12/9)",
