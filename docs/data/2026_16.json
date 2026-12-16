@@ -58,11 +58,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -105 (8/31)",
-      "spread_current_raw": -2.5,
-      "spread_history": [],
-      "total_current": "O/U 38.5 (-104.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+6.5 -110 (12/15)",
+      "spread_current_raw": 6.5,
+      "spread_history": [
+        "-2.5 -105 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-110.0) (12/15)",
+      "total_history": [
+        "O/U 38.5 (-104.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -121,11 +125,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-1.5 -105 (8/31)",
-      "spread_current_raw": -1.5,
-      "spread_history": [],
-      "total_current": "O/U 47.5 (-115.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-5.5 -105 (12/15)",
+      "spread_current_raw": -5.5,
+      "spread_history": [
+        "-1.5 -105 (8/31)"
+      ],
+      "total_current": "O/U 48.5 (-115.0) (12/15)",
+      "total_history": [
+        "O/U 47.5 (-115.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -183,11 +191,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+1.5 -105 (8/31)",
-      "spread_current_raw": 1.5,
-      "spread_history": [],
-      "total_current": "O/U 46.5 (-115.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+2.5 +100 (12/15)",
+      "spread_current_raw": 2.5,
+      "spread_history": [
+        "+1.5 -105 (8/31)"
+      ],
+      "total_current": "O/U 47.5 (-105.0) (12/15)",
+      "total_history": [
+        "O/U 46.5 (-115.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -246,11 +258,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+1.5 -115 (8/31)",
-      "spread_current_raw": 1.5,
-      "spread_history": [],
-      "total_current": "O/U 45.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-4.5 -110 (12/15)",
+      "spread_current_raw": -4.5,
+      "spread_history": [
+        "+1.5 -115 (8/31)"
+      ],
+      "total_current": "O/U 40.5 (-105.0) (12/15)",
+      "total_history": [
+        "O/U 45.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -307,11 +323,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+1.5 -110 (8/31)",
-      "spread_current_raw": 1.5,
-      "spread_history": [],
-      "total_current": "O/U 52.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+8.5 -110 (12/15)",
+      "spread_current_raw": 8.5,
+      "spread_history": [
+        "+1.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 51.5 (-110.0) (12/15)",
+      "total_history": [
+        "O/U 52.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -369,11 +389,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -110 (8/31)",
-      "spread_current_raw": -2.5,
-      "spread_history": [],
-      "total_current": "O/U 46.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-5.5 -115 (12/15)",
+      "spread_current_raw": -5.5,
+      "spread_history": [
+        "-2.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-110.0) (12/15)",
+      "total_history": [
+        "O/U 46.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -430,11 +454,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+1.5 -110 (8/31)",
-      "spread_current_raw": 1.5,
-      "spread_history": [],
-      "total_current": "O/U 45.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+3.5 -105 (12/15)",
+      "spread_current_raw": 3.5,
+      "spread_history": [
+        "+1.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-110.0) (12/15)",
+      "total_history": [
+        "O/U 45.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -495,11 +523,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-10.0 -110 (8/31)",
-      "spread_current_raw": -10.0,
-      "spread_history": [],
-      "total_current": "O/U 43.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-1.5 -110 (12/15)",
+      "spread_current_raw": -1.5,
+      "spread_history": [
+        "-10.0 -110 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-105.0) (12/15)",
+      "total_history": [
+        "O/U 43.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -557,11 +589,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+7.0 -108 (8/31)",
-      "spread_current_raw": 7.0,
-      "spread_history": [],
-      "total_current": "O/U 45.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+3.5 -115 (12/15)",
+      "spread_current_raw": 3.5,
+      "spread_history": [
+        "+7.0 -108 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-110.0) (12/15)",
+      "total_history": [
+        "O/U 45.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -617,9 +653,11 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-5.5 -110 (8/31)",
-      "spread_current_raw": -5.5,
-      "spread_history": [],
+      "spread_current": "-3.0 -110 (12/15)",
+      "spread_current_raw": -3.0,
+      "spread_history": [
+        "-5.5 -110 (8/31)"
+      ],
       "total_current": "O/U 44.5 (-110.0) (8/31)",
       "total_history": [],
       "home_score": null,
@@ -678,11 +716,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+6.5 -110 (8/31)",
-      "spread_current_raw": 6.5,
-      "spread_history": [],
-      "total_current": "O/U 40.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-2.5 -110 (12/15)",
+      "spread_current_raw": -2.5,
+      "spread_history": [
+        "+6.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 41.5 (-110.0) (12/15)",
+      "total_history": [
+        "O/U 40.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -737,11 +779,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.5 -110 (8/31)",
-      "spread_current_raw": -3.5,
-      "spread_history": [],
-      "total_current": "O/U 41.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-2.5 -105 (12/15)",
+      "spread_current_raw": -2.5,
+      "spread_history": [
+        "-3.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 42.5 (-115.0) (12/15)",
+      "total_history": [
+        "O/U 41.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -797,11 +843,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-1.5 -110 (8/31)",
-      "spread_current_raw": -1.5,
-      "spread_history": [],
-      "total_current": "O/U 42.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "-2.5 -115 (12/15)",
+      "spread_current_raw": -2.5,
+      "spread_history": [
+        "-1.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 48.5 (-115.0) (12/15)",
+      "total_history": [
+        "O/U 42.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -860,11 +910,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 +100 (8/31)",
-      "spread_current_raw": -3.0,
-      "spread_history": [],
-      "total_current": "O/U 46.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+2.5 +100 (12/15)",
+      "spread_current_raw": 2.5,
+      "spread_history": [
+        "-3.0 +100 (8/31)"
+      ],
+      "total_current": "O/U 48.5 (-115.0) (12/15)",
+      "total_history": [
+        "O/U 46.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -923,11 +977,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 -102 (8/31)",
-      "spread_current_raw": -3.0,
-      "spread_history": [],
-      "total_current": "O/U 51.5 (-110.0) (8/31)",
-      "total_history": [],
+      "spread_current": "+3.5 -115 (12/15)",
+      "spread_current_raw": 3.5,
+      "spread_history": [
+        "-3.0 -102 (8/31)"
+      ],
+      "total_current": "O/U 55.5 (-110.0) (12/15)",
+      "total_history": [
+        "O/U 51.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -989,9 +1047,11 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-4.5 -110 (8/31)",
-      "spread_current_raw": -4.5,
-      "spread_history": [],
+      "spread_current": "-6.5 -110 (12/15)",
+      "spread_current_raw": -6.5,
+      "spread_history": [
+        "-4.5 -110 (8/31)"
+      ],
       "total_current": "O/U 49.5 (-110.0) (8/31)",
       "total_history": [],
       "home_score": null,

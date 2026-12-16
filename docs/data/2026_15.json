@@ -54,23 +54,235 @@
           "depth_chart_conflict": null
         }
       ],
-      "home_injuries": [],
-      "away_injuries": [],
+      "home_injuries": [
+        {
+          "name": "David Njoku",
+          "position": "TE",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "11% target share (11 gm) &middot; 64% off. snaps"
+        },
+        {
+          "name": "Derwin James",
+          "position": "S",
+          "status": "Limited (practice) - Hamstring",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "93% def. snaps"
+        },
+        {
+          "name": "Daiyan Henley",
+          "position": "LB",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "97% def. snaps"
+        },
+        {
+          "name": "Kimani Vidal",
+          "position": "RB",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "6% target share (12 gm) &middot; 57% off. snaps"
+        },
+        {
+          "name": "Tre Harris",
+          "position": "WR",
+          "status": "Limited (practice) - Back",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "8% target share (17 gm) &middot; 49% off. snaps"
+        },
+        {
+          "name": "Travis Burke",
+          "position": "T",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        }
+      ],
+      "away_injuries": [
+        {
+          "name": "Mike Evans",
+          "position": "WR",
+          "status": "DNP (practice) - Achilles",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "22% target share (8 gm) &middot; 66% off. snaps"
+        },
+        {
+          "name": "Siran Neal",
+          "position": "S",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Dre Greenlaw",
+          "position": "LB",
+          "status": "Limited (practice) - Neck",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "56% def. snaps"
+        },
+        {
+          "name": "Luke Gifford",
+          "position": "LB",
+          "status": "Limited (practice) - Neck",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "15% def. snaps"
+        },
+        {
+          "name": "Deebo Samuel Sr.",
+          "position": "WR",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "22% target share (16 gm) &middot; 72% off. snaps"
+        },
+        {
+          "name": "Deommodore Lenoir",
+          "position": "CB",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "99% def. snaps"
+        },
+        {
+          "name": "Garret Wallow",
+          "position": "LB",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "18% def. snaps"
+        },
+        {
+          "name": "Mac Jones",
+          "position": "QB",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "69% off. snaps"
+        },
+        {
+          "name": "Dominick Puni",
+          "position": "G",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "100% off. snaps"
+        },
+        {
+          "name": "Upton Stout",
+          "position": "CB",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "58% def. snaps"
+        }
+      ],
       "situational_note": "",
       "player_impact_entries": {
         "home": [],
         "away": []
       },
-      "spread_current": "+11.5 -110 (12/14)",
-      "spread_current_raw": 11.5,
+      "spread_current": "+10.5 -105 (12/15)",
+      "spread_current_raw": 10.5,
       "spread_history": [
+        "+11.5 -110 (12/14)",
         "+12.5 -115 (12/14)",
         "+13.5 -110 (12/12)",
         "+13.5 +100 (12/8)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 49.5 (-110.0) (12/14)",
+      "total_current": "O/U 50.5 (-108.0) (12/15)",
       "total_history": [
+        "O/U 49.5 (-110.0) (12/14)",
         "O/U 47.5 (-116.0) (12/14)",
         "O/U 46.5 (-115.0) (12/8)",
         "O/U 47.5 (-110.0) (8/31)"
@@ -125,7 +337,138 @@
           "depth_chart_conflict": null
         }
       ],
-      "home_injuries": [],
+      "home_injuries": [
+        {
+          "name": "Jonathan Jones",
+          "position": "CB",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "60% def. snaps"
+        },
+        {
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "status": "Limited (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "18% target share (16 gm) &middot; 85% off. snaps"
+        },
+        {
+          "name": "Michael Carter II",
+          "position": "CB",
+          "status": "Limited (practice) - Abdomen",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "27% def. snaps"
+        },
+        {
+          "name": "Riq Woolen",
+          "position": "CB",
+          "status": "DNP (practice) - Quadricep",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "78% def. snaps"
+        },
+        {
+          "name": "Jalen Carter",
+          "position": "DT",
+          "status": "Limited (practice) - Neck",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "86% def. snaps"
+        },
+        {
+          "name": "Kelee Ringo",
+          "position": "CB",
+          "status": "DNP (practice) - Hamstring",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "26% def. snaps"
+        },
+        {
+          "name": "Jeremiah Trotter Jr.",
+          "position": "LB",
+          "status": "Limited (practice) - Concussion",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "7% def. snaps"
+        },
+        {
+          "name": "Darius Cooper",
+          "position": "WR",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "6% target share (6 gm) &middot; 26% off. snaps"
+        },
+        {
+          "name": "Drew Kendall",
+          "position": "C",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "17% off. snaps"
+        },
+        {
+          "name": "Jihaad Campbell",
+          "position": "LB",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "60% def. snaps"
+        }
+      ],
       "away_injuries": [],
       "situational_note": "",
       "player_impact_entries": {
@@ -197,23 +540,118 @@
           "depth_chart_conflict": null
         }
       ],
-      "home_injuries": [],
-      "away_injuries": [],
+      "home_injuries": [
+        {
+          "name": "Greg Rousseau",
+          "position": "LB",
+          "status": "Limited (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "68% def. snaps"
+        },
+        {
+          "name": "Keleki Latu",
+          "position": "TE",
+          "status": "DNP (practice) - Thumb",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "6% target share (2 gm) &middot; 23% off. snaps"
+        }
+      ],
+      "away_injuries": [
+        {
+          "name": "Cam Lewis",
+          "position": "S",
+          "status": "DNP (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "40% def. snaps"
+        },
+        {
+          "name": "Clark Phillips III",
+          "position": "CB",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Austin Booker",
+          "position": "DE",
+          "status": "DNP (practice) - Oblique",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "82% def. snaps"
+        },
+        {
+          "name": "Colston Loveland",
+          "position": "TE",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "16% target share (18 gm) &middot; 65% off. snaps"
+        },
+        {
+          "name": "Ozzy Trapilo",
+          "position": "T",
+          "status": "DNP (practice) - Foot",
+          "trend": [
+            {
+              "date": "2026-12-16",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "53% off. snaps"
+        }
+      ],
       "situational_note": "",
       "player_impact_entries": {
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -115 (12/14)",
+      "spread_current": "-2.5 -120 (12/15)",
       "spread_current_raw": -2.5,
       "spread_history": [
+        "-2.5 -115 (12/14)",
         "-2.5 -110 (12/14)",
         "-1.5 -110 (12/9)",
         "-2.5 -105 (12/8)",
         "-3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 55.5 (-114.0) (12/14)",
+      "total_current": "O/U 56.5 (-110.0) (12/15)",
       "total_history": [
+        "O/U 55.5 (-114.0) (12/14)",
         "O/U 52.5 (-110.0) (12/14)",
         "O/U 52.5 (-105.0) (12/10)",
         "O/U 50.5 (-110.0) (12/8)",
@@ -281,8 +719,9 @@
         "+3.5 -110 (12/8)",
         "+2.5 +100 (8/31)"
       ],
-      "total_current": "O/U 56.5 (+100.0) (12/14)",
+      "total_current": "O/U 55.5 (-110.0) (12/15)",
       "total_history": [
+        "O/U 56.5 (+100.0) (12/14)",
         "O/U 53.5 (-115.0) (12/14)",
         "O/U 51.5 (-110.0) (12/8)",
         "O/U 47.5 (-110.0) (8/31)"
@@ -350,8 +789,9 @@
         "-14.5 -105 (12/8)",
         "-10.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-115.0) (12/8)",
+      "total_current": "O/U 42.5 (-110.0) (12/15)",
       "total_history": [
+        "O/U 42.5 (-115.0) (12/8)",
         "O/U 45.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -410,15 +850,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+2.5 +100 (12/14)",
-      "spread_current_raw": 2.5,
+      "spread_current": "-3.5 -108 (12/15)",
+      "spread_current_raw": -3.5,
       "spread_history": [
+        "+2.5 +100 (12/14)",
         "+3.0 -110 (12/14)",
         "+1.5 -115 (12/8)",
         "-3.0 -110 (8/31)"
       ],
-      "total_current": "O/U 47.5 (-105.0) (12/14)",
+      "total_current": "O/U 42.5 (-110.0) (12/15)",
       "total_history": [
+        "O/U 47.5 (-105.0) (12/14)",
         "O/U 46.5 (-110.0) (12/14)",
         "O/U 47.5 (-105.0) (12/11)",
         "O/U 47.5 (+100.0) (12/9)",
@@ -485,15 +927,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -114 (12/14)",
+      "spread_current": "-2.5 -120 (12/15)",
       "spread_current_raw": -2.5,
       "spread_history": [
+        "-2.5 -114 (12/14)",
         "-3.0 -105 (12/12)",
         "-3.0 +100 (12/8)",
         "-4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 39.5 (-110.0) (12/14)",
+      "total_current": "O/U 41.5 (-105.0) (12/15)",
       "total_history": [
+        "O/U 39.5 (-110.0) (12/14)",
         "O/U 38.5 (-110.0) (12/14)",
         "O/U 41.5 (-105.0) (12/8)",
         "O/U 40.5 (-110.0) (8/31)"
@@ -560,15 +1004,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -112 (12/14)",
+      "spread_current": "-2.5 -115 (12/15)",
       "spread_current_raw": -2.5,
       "spread_history": [
+        "-2.5 -112 (12/14)",
         "-3.0 -112 (12/14)",
         "-2.5 -120 (12/8)",
         "+2.5 +100 (8/31)"
       ],
-      "total_current": "O/U 39.5 (-108.0) (12/14)",
+      "total_current": "O/U 38.5 (-110.0) (12/15)",
       "total_history": [
+        "O/U 39.5 (-108.0) (12/14)",
         "O/U 38.5 (-115.0) (12/14)",
         "O/U 40.5 (-105.0) (12/8)",
         "O/U 46.5 (-110.0) (8/31)"
@@ -635,8 +1081,9 @@
         "-5.5 -110 (12/8)",
         "-3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 43.5 (-105.0) (12/14)",
+      "total_current": "O/U 42.5 (-112.0) (12/15)",
       "total_history": [
+        "O/U 43.5 (-105.0) (12/14)",
         "O/U 44.5 (-115.0) (12/14)",
         "O/U 42.5 (-105.0) (12/8)",
         "O/U 45.5 (-110.0) (8/31)"
@@ -696,15 +1143,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-1.5 -105 (12/14)",
+      "spread_current": "-1.5 +100 (12/15)",
       "spread_current_raw": -1.5,
       "spread_history": [
+        "-1.5 -105 (12/14)",
         "-1.5 +100 (12/14)",
         "-1.5 -115 (12/8)",
         "+1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 48.5 (-105.0) (12/14)",
+      "total_current": "O/U 47.5 (-115.0) (12/15)",
       "total_history": [
+        "O/U 48.5 (-105.0) (12/14)",
         "O/U 47.5 (-108.0) (12/14)",
         "O/U 46.5 (-120.0) (12/8)",
         "O/U 47.5 (-110.0) (8/31)"
@@ -765,14 +1214,16 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-5.5 -116 (12/14)",
+      "spread_current": "-5.5 -110 (12/15)",
       "spread_current_raw": -5.5,
       "spread_history": [
+        "-5.5 -116 (12/14)",
         "-5.5 -110 (12/8)",
         "-3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-110.0) (12/14)",
+      "total_current": "O/U 41.5 (-112.0) (12/15)",
       "total_history": [
+        "O/U 41.5 (-110.0) (12/14)",
         "O/U 40.5 (-105.0) (12/14)",
         "O/U 41.5 (-115.0) (12/8)",
         "O/U 46.5 (-110.0) (8/31)"
@@ -832,16 +1283,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -120 (12/14)",
-      "spread_current_raw": 3.5,
+      "spread_current": "+4.5 -115 (12/15)",
+      "spread_current_raw": 4.5,
       "spread_history": [
+        "+3.5 -120 (12/14)",
         "+3.5 -116 (12/14)",
         "+3.0 -105 (12/9)",
         "+3.0 -110 (12/8)",
         "+1.5 -122 (8/31)"
       ],
-      "total_current": "O/U 44.5 (-104.0) (12/14)",
+      "total_current": "O/U 43.5 (-110.0) (12/15)",
       "total_history": [
+        "O/U 44.5 (-104.0) (12/14)",
         "O/U 44.5 (-110.0) (12/14)",
         "O/U 45.5 (-105.0) (12/8)",
         "O/U 41.5 (-110.0) (8/31)"
@@ -908,8 +1361,9 @@
         "-6.5 -105 (12/8)",
         "-6.0 -110 (8/31)"
       ],
-      "total_current": "O/U 51.5 (-105.0) (12/14)",
+      "total_current": "O/U 51.5 (-108.0) (12/15)",
       "total_history": [
+        "O/U 51.5 (-105.0) (12/14)",
         "O/U 51.5 (-110.0) (12/14)",
         "O/U 51.5 (-115.0) (12/8)",
         "O/U 52.5 (-110.0) (8/31)"
@@ -979,8 +1433,9 @@
         "+4.5 -105 (12/8)",
         "+4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 44.5 (-110.0) (12/14)",
+      "total_current": "O/U 44.5 (-112.0) (12/15)",
       "total_history": [
+        "O/U 44.5 (-110.0) (12/14)",
         "O/U 43.5 (-114.0) (12/14)",
         "O/U 43.5 (+100.0) (12/8)",
         "O/U 41.5 (-110.0) (8/31)"
@@ -1041,9 +1496,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.5 -105 (12/14)",
-      "spread_current_raw": -3.5,
+      "spread_current": "-4.5 -110 (12/15)",
+      "spread_current_raw": -4.5,
       "spread_history": [
+        "-3.5 -105 (12/14)",
         "-1.5 -120 (12/12)",
         "-1.5 -115 (12/12)",
         "-2.5 -105 (12/11)",
