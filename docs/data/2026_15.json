@@ -95,6 +95,19 @@
           "usage_note": "97% def. snaps"
         },
         {
+          "name": "Scott Matlock",
+          "position": "FB",
+          "status": "DNP (practice) - Illness",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "4% target share (3 gm) &middot; 30% off. snaps &middot; 2% def. snaps"
+        },
+        {
           "name": "Kimani Vidal",
           "position": "RB",
           "status": "DNP (practice) - Knee",
@@ -138,12 +151,17 @@
         {
           "name": "Mike Evans",
           "position": "WR",
-          "status": "DNP (practice) - Achilles",
+          "status": "Limited (practice) - Achilles",
           "trend": [
             {
               "date": "2026-12-16",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "22% target share (8 gm) &middot; 66% off. snaps"
@@ -280,8 +298,9 @@
         "+13.5 +100 (12/8)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 50.5 (-108.0) (12/15)",
+      "total_current": "O/U 50.5 (-115.0) (12/16)",
       "total_history": [
+        "O/U 50.5 (-108.0) (12/15)",
         "O/U 49.5 (-110.0) (12/14)",
         "O/U 47.5 (-116.0) (12/14)",
         "O/U 46.5 (-115.0) (12/8)",
@@ -469,22 +488,168 @@
           "usage_note": "60% def. snaps"
         }
       ],
-      "away_injuries": [],
+      "away_injuries": [
+        {
+          "name": "DeMarcus Lawrence",
+          "position": "LB",
+          "status": "DNP (practice) - Shoulder",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "59% def. snaps"
+        },
+        {
+          "name": "Jarran Reed",
+          "position": "DT",
+          "status": "Limited (practice) - Toe",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "46% def. snaps"
+        },
+        {
+          "name": "Quenton Nelson",
+          "position": "G",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "97% off. snaps"
+        },
+        {
+          "name": "Ernest Jones",
+          "position": "LB",
+          "status": "Limited (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "93% def. snaps"
+        },
+        {
+          "name": "Irvin Charles",
+          "position": "WR",
+          "status": "Limited (practice) - Concussion",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": null
+        },
+        {
+          "name": "Rashid Shaheed",
+          "position": "WR",
+          "status": "DNP (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "14% target share (21 gm) &middot; 60% off. snaps"
+        },
+        {
+          "name": "Abraham Lucas",
+          "position": "T",
+          "status": "Limited (practice) - Ankle",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            }
+          ],
+          "usage_note": "100% off. snaps"
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "position": "WR",
+          "status": "DNP (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "32% target share (20 gm) &middot; 77% off. snaps"
+        },
+        {
+          "name": "Ty Okada",
+          "position": "S",
+          "status": "DNP (practice) - Knee",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "59% def. snaps"
+        },
+        {
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "status": "DNP (practice) - Not injury related - resting player",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "7% target share (11 gm) &middot; 46% off. snaps"
+        },
+        {
+          "name": "Nehemiah Pritchett",
+          "position": "CB",
+          "status": "DNP (practice) - Hamstring",
+          "trend": [
+            {
+              "date": "2026-12-17",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "7% def. snaps"
+        }
+      ],
       "situational_note": "",
       "player_impact_entries": {
         "home": [],
         "away": []
       },
-      "spread_current": "+10.5 -105 (12/14)",
-      "spread_current_raw": 10.5,
+      "spread_current": "+11.5 -110 (12/16)",
+      "spread_current_raw": 11.5,
       "spread_history": [
+        "+10.5 -105 (12/14)",
         "+9.5 -110 (12/14)",
         "+7.5 -110 (12/10)",
         "+7.5 +100 (12/8)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 39.5 (-105.0) (12/14)",
+      "total_current": "O/U 39.5 (-110.0) (12/16)",
       "total_history": [
+        "O/U 39.5 (-105.0) (12/14)",
         "O/U 40.5 (-110.0) (12/8)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
@@ -711,16 +876,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -110 (12/14)",
+      "spread_current": "+3.5 -110 (12/16)",
       "spread_current_raw": 3.5,
       "spread_history": [
+        "+3.5 -106 (12/16)",
+        "+3.5 -110 (12/14)",
         "+3.5 -115 (12/11)",
         "+3.5 -120 (12/9)",
         "+3.5 -110 (12/8)",
         "+2.5 +100 (8/31)"
       ],
-      "total_current": "O/U 55.5 (-110.0) (12/15)",
+      "total_current": "O/U 55.5 (-114.0) (12/16)",
       "total_history": [
+        "O/U 55.5 (-110.0) (12/15)",
         "O/U 56.5 (+100.0) (12/14)",
         "O/U 53.5 (-115.0) (12/14)",
         "O/U 51.5 (-110.0) (12/8)",
@@ -850,9 +1018,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.5 -108 (12/15)",
-      "spread_current_raw": -3.5,
+      "spread_current": "-3.0 -105 (12/16)",
+      "spread_current_raw": -3.0,
       "spread_history": [
+        "-3.5 -108 (12/15)",
         "+2.5 +100 (12/14)",
         "+3.0 -110 (12/14)",
         "+1.5 -115 (12/8)",
@@ -927,9 +1096,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -120 (12/15)",
-      "spread_current_raw": -2.5,
+      "spread_current": "-3.0 -105 (12/16)",
+      "spread_current_raw": -3.0,
       "spread_history": [
+        "-2.5 -120 (12/15)",
         "-2.5 -114 (12/14)",
         "-3.0 -105 (12/12)",
         "-3.0 +100 (12/8)",
@@ -1012,8 +1182,10 @@
         "-2.5 -120 (12/8)",
         "+2.5 +100 (8/31)"
       ],
-      "total_current": "O/U 38.5 (-110.0) (12/15)",
+      "total_current": "O/U 39.5 (-110.0) (12/16)",
       "total_history": [
+        "O/U 38.5 (-115.0) (12/16)",
+        "O/U 38.5 (-110.0) (12/15)",
         "O/U 39.5 (-108.0) (12/14)",
         "O/U 38.5 (-115.0) (12/14)",
         "O/U 40.5 (-105.0) (12/8)",
@@ -1081,8 +1253,9 @@
         "-5.5 -110 (12/8)",
         "-3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-112.0) (12/15)",
+      "total_current": "O/U 42.5 (-115.0) (12/16)",
       "total_history": [
+        "O/U 42.5 (-112.0) (12/15)",
         "O/U 43.5 (-105.0) (12/14)",
         "O/U 44.5 (-115.0) (12/14)",
         "O/U 42.5 (-105.0) (12/8)",
@@ -1143,9 +1316,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-1.5 +100 (12/15)",
-      "spread_current_raw": -1.5,
+      "spread_current": "+1.5 -120 (12/16)",
+      "spread_current_raw": 1.5,
       "spread_history": [
+        "-1.5 +100 (12/15)",
         "-1.5 -105 (12/14)",
         "-1.5 +100 (12/14)",
         "-1.5 -115 (12/8)",
@@ -1283,17 +1457,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+4.5 -115 (12/15)",
+      "spread_current": "+4.5 -105 (12/16)",
       "spread_current_raw": 4.5,
       "spread_history": [
+        "+4.5 -115 (12/15)",
         "+3.5 -120 (12/14)",
         "+3.5 -116 (12/14)",
         "+3.0 -105 (12/9)",
         "+3.0 -110 (12/8)",
         "+1.5 -122 (8/31)"
       ],
-      "total_current": "O/U 43.5 (-110.0) (12/15)",
+      "total_current": "O/U 43.5 (-105.0) (12/16)",
       "total_history": [
+        "O/U 43.5 (-110.0) (12/15)",
         "O/U 44.5 (-104.0) (12/14)",
         "O/U 44.5 (-110.0) (12/14)",
         "O/U 45.5 (-105.0) (12/8)",
@@ -1354,9 +1530,11 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.5 -115 (12/14)",
+      "spread_current": "-3.5 -108 (12/16)",
       "spread_current_raw": -3.5,
       "spread_history": [
+        "-3.5 -110 (12/16)",
+        "-3.5 -115 (12/14)",
         "-5.5 -105 (12/14)",
         "-6.5 -105 (12/8)",
         "-6.0 -110 (8/31)"
@@ -1424,17 +1602,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+6.5 -115 (12/14)",
+      "spread_current": "+6.5 +100 (12/16)",
       "spread_current_raw": 6.5,
       "spread_history": [
+        "+6.5 -115 (12/14)",
         "+5.5 -116 (12/14)",
         "+4.5 -115 (12/11)",
         "+3.5 -110 (12/9)",
         "+4.5 -105 (12/8)",
         "+4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 44.5 (-112.0) (12/15)",
+      "total_current": "O/U 44.5 (-116.0) (12/16)",
       "total_history": [
+        "O/U 44.5 (-112.0) (12/15)",
         "O/U 44.5 (-110.0) (12/14)",
         "O/U 43.5 (-114.0) (12/14)",
         "O/U 43.5 (+100.0) (12/8)",
@@ -1496,9 +1676,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-4.5 -110 (12/15)",
+      "spread_current": "-4.5 -104 (12/16)",
       "spread_current_raw": -4.5,
       "spread_history": [
+        "-4.5 -110 (12/15)",
         "-3.5 -105 (12/14)",
         "-1.5 -120 (12/12)",
         "-1.5 -115 (12/12)",
@@ -1578,8 +1759,9 @@
         "-9.5 -115 (12/8)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 38.5 (-105.0) (12/14)",
+      "total_current": "O/U 37.5 (-105.0) (12/16)",
       "total_history": [
+        "O/U 38.5 (-105.0) (12/14)",
         "O/U 38.5 (-115.0) (12/14)",
         "O/U 41.5 (+100.0) (12/12)",
         "O/U 42.5 (-105.0) (12/8)",
