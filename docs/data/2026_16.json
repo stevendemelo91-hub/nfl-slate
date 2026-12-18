@@ -58,13 +58,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+6.5 -110 (12/15)",
+      "spread_current": "+6.5 -115 (12/16)",
       "spread_current_raw": 6.5,
       "spread_history": [
+        "+6.5 -110 (12/15)",
         "-2.5 -105 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-114.0) (12/16)",
+      "total_current": "O/U 40.5 (-110.0) (12/17)",
       "total_history": [
+        "O/U 41.5 (-114.0) (12/16)",
         "O/U 42.5 (-110.0) (12/15)",
         "O/U 38.5 (-104.0) (8/31)"
       ],
@@ -637,8 +639,8 @@
         },
         {
           "team": "ARI",
-          "depth_chart_starter": "Carson Beck",
-          "normal_starter_used_for_elite_check": "Carson Beck",
+          "depth_chart_starter": "Kedon Slovis",
+          "normal_starter_used_for_elite_check": "Kedon Slovis",
           "is_elite_starter": false,
           "backup_starting": false,
           "rookie_starting": false,
