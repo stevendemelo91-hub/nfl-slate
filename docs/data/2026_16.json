@@ -328,13 +328,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+8.5 -110 (12/15)",
-      "spread_current_raw": 8.5,
+      "spread_current": "+7.5 -110 (12/19)",
+      "spread_current_raw": 7.5,
       "spread_history": [
+        "+8.5 -110 (12/15)",
         "+1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 51.5 (-110.0) (12/15)",
+      "total_current": "O/U 51.5 (-115.0) (12/19)",
       "total_history": [
+        "O/U 51.5 (-110.0) (12/15)",
         "O/U 52.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -529,9 +531,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-1.5 -110 (12/15)",
+      "spread_current": "-1.5 -105 (12/19)",
       "spread_current_raw": -1.5,
       "spread_history": [
+        "-1.5 -110 (12/15)",
         "-10.0 -110 (8/31)"
       ],
       "total_current": "O/U 42.5 (-105.0) (12/15)",
@@ -728,8 +731,9 @@
       "spread_history": [
         "+6.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-110.0) (12/15)",
+      "total_current": "O/U 41.5 (-114.0) (12/19)",
       "total_history": [
+        "O/U 41.5 (-110.0) (12/15)",
         "O/U 40.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -855,8 +859,9 @@
       "spread_history": [
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 49.5 (-115.0) (12/18)",
+      "total_current": "O/U 49.5 (-116.0) (12/19)",
       "total_history": [
+        "O/U 49.5 (-115.0) (12/18)",
         "O/U 49.5 (-110.0) (12/16)",
         "O/U 48.5 (-115.0) (12/15)",
         "O/U 42.5 (-110.0) (8/31)"
@@ -919,14 +924,16 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+2.5 -110 (12/18)",
+      "spread_current": "+2.5 -106 (12/18)",
       "spread_current_raw": 2.5,
       "spread_history": [
+        "+2.5 -110 (12/18)",
         "+2.5 +100 (12/15)",
         "-3.0 +100 (8/31)"
       ],
-      "total_current": "O/U 48.5 (-112.0) (12/18)",
+      "total_current": "O/U 48.5 (+100.0) (12/18)",
       "total_history": [
+        "O/U 48.5 (-112.0) (12/18)",
         "O/U 48.5 (-115.0) (12/15)",
         "O/U 46.5 (-110.0) (8/31)"
       ],
