@@ -68,8 +68,9 @@
         "+6.5 -110 (12/15)",
         "-2.5 -105 (8/31)"
       ],
-      "total_current": "O/U 37.5 (+100.0) (12/21)",
+      "total_current": "O/U 36.5 (-110.0) (12/22)",
       "total_history": [
+        "O/U 37.5 (+100.0) (12/21)",
         "O/U 37.5 (-106.0) (12/20)",
         "O/U 37.5 (-105.0) (12/20)",
         "O/U 39.5 (-106.0) (12/19)",
@@ -136,17 +137,22 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.5 -114 (12/21)",
+      "spread_current": "-3.5 -105 (12/22)",
       "spread_current_raw": -3.5,
       "spread_history": [
+        "-3.5 -112 (12/22)",
+        "-3.5 -114 (12/21)",
         "-4.5 -105 (12/20)",
         "-4.5 -110 (12/20)",
         "-5.5 +100 (12/17)",
         "-5.5 -105 (12/15)",
         "-1.5 -105 (8/31)"
       ],
-      "total_current": "O/U 49.5 (-115.0) (12/21)",
+      "total_current": "O/U 48.5 (-115.0) (12/22)",
       "total_history": [
+        "O/U 49.5 (+100.0) (12/22)",
+        "O/U 49.5 (-114.0) (12/22)",
+        "O/U 49.5 (-115.0) (12/21)",
         "O/U 48.5 (-110.0) (12/20)",
         "O/U 47.5 (-110.0) (12/20)",
         "O/U 49.5 (-115.0) (12/20)",
@@ -217,8 +223,10 @@
         "+2.5 +100 (12/15)",
         "+1.5 -105 (8/31)"
       ],
-      "total_current": "O/U 51.5 (-115.0) (12/21)",
+      "total_current": "O/U 52.5 (-110.0) (12/22)",
       "total_history": [
+        "O/U 51.5 (-110.0) (12/22)",
+        "O/U 51.5 (-115.0) (12/21)",
         "O/U 49.5 (-112.0) (12/20)",
         "O/U 48.5 (-110.0) (12/20)",
         "O/U 47.5 (-105.0) (12/15)",
@@ -290,8 +298,9 @@
         "-4.5 -110 (12/15)",
         "+1.5 -115 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-110.0) (12/21)",
+      "total_current": "O/U 40.5 (-108.0) (12/22)",
       "total_history": [
+        "O/U 40.5 (-110.0) (12/21)",
         "O/U 40.5 (-115.0) (12/19)",
         "O/U 40.5 (-105.0) (12/15)",
         "O/U 45.5 (-110.0) (8/31)"
@@ -352,17 +361,20 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+7.0 -105 (12/21)",
-      "spread_current_raw": 7.0,
+      "spread_current": "+7.5 -120 (12/22)",
+      "spread_current_raw": 7.5,
       "spread_history": [
+        "+7.0 -105 (12/21)",
         "+7.5 -114 (12/21)",
         "+7.0 -105 (12/20)",
         "+7.5 -110 (12/19)",
         "+8.5 -110 (12/15)",
         "+1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 53.5 (-110.0) (12/21)",
+      "total_current": "O/U 53.5 (-115.0) (12/22)",
       "total_history": [
+        "O/U 52.5 (-110.0) (12/22)",
+        "O/U 53.5 (-110.0) (12/21)",
         "O/U 52.5 (-116.0) (12/20)",
         "O/U 51.5 (-115.0) (12/19)",
         "O/U 51.5 (-110.0) (12/15)",
@@ -430,8 +442,9 @@
         "-5.5 -115 (12/15)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-115.0) (12/21)",
+      "total_current": "O/U 42.5 (-115.0) (12/22)",
       "total_history": [
+        "O/U 41.5 (-115.0) (12/21)",
         "O/U 42.5 (-105.0) (12/21)",
         "O/U 42.5 (-110.0) (12/15)",
         "O/U 46.5 (-110.0) (8/31)"
@@ -464,9 +477,9 @@
       "qb_candidates": [
         {
           "team": "ATL",
-          "depth_chart_starter": "Andy Dalton",
-          "normal_starter_used_for_elite_check": "Andy Dalton",
-          "is_elite_starter": false,
+          "depth_chart_starter": "Daniel Jones",
+          "normal_starter_used_for_elite_check": "Daniel Jones",
+          "is_elite_starter": true,
           "backup_starting": false,
           "rookie_starting": false,
           "qb_value": 0.0,
@@ -492,15 +505,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -110 (12/21)",
+      "spread_current": "+3.0 -115 (12/22)",
       "spread_current_raw": 3.0,
       "spread_history": [
+        "+3.0 -110 (12/21)",
         "+2.5 +102 (12/20)",
         "+3.5 -105 (12/15)",
         "+1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-108.0) (12/21)",
+      "total_current": "O/U 42.5 (-115.0) (12/22)",
       "total_history": [
+        "O/U 42.5 (-108.0) (12/21)",
         "O/U 43.5 (-104.0) (12/20)",
         "O/U 42.5 (-110.0) (12/15)",
         "O/U 45.5 (-110.0) (8/31)"
@@ -571,8 +586,9 @@
         "-1.5 -110 (12/15)",
         "-10.0 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-114.0) (12/20)",
+      "total_current": "O/U 41.5 (-105.0) (12/22)",
       "total_history": [
+        "O/U 40.5 (-114.0) (12/20)",
         "O/U 42.5 (-105.0) (12/15)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
@@ -633,9 +649,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+4.5 -115 (12/21)",
-      "spread_current_raw": 4.5,
+      "spread_current": "+3.5 +100 (12/22)",
+      "spread_current_raw": 3.5,
       "spread_history": [
+        "+4.5 -115 (12/21)",
         "+3.5 -105 (12/20)",
         "+3.5 -106 (12/18)",
         "+3.5 -115 (12/15)",
@@ -684,8 +701,8 @@
         },
         {
           "team": "ARI",
-          "depth_chart_starter": "Kedon Slovis",
-          "normal_starter_used_for_elite_check": "Kedon Slovis",
+          "depth_chart_starter": "Carson Beck",
+          "normal_starter_used_for_elite_check": "Carson Beck",
           "is_elite_starter": false,
           "backup_starting": false,
           "rookie_starting": false,
@@ -701,9 +718,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-5.5 -115 (12/21)",
-      "spread_current_raw": -5.5,
+      "spread_current": "-6.5 -105 (12/22)",
+      "spread_current_raw": -6.5,
       "spread_history": [
+        "-5.5 -115 (12/21)",
         "-4.5 -115 (12/20)",
         "-3.0 -110 (12/15)",
         "-5.5 -110 (8/31)"
@@ -721,17 +739,18 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.469,
-      "away_win_probability": 0.531,
+      "home_win_probability": 0.487,
+      "away_win_probability": 0.513,
       "favored": "NE",
-      "raw_strength_score": -0.12,
+      "raw_strength_score": -0.05,
       "feature_breakdown": {
         "rank_coefficient_home": -0.5,
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
         "rest_coefficient_home": 0.5,
-        "road_trip_coefficient_home": 1.0
+        "road_trip_coefficient_home": -1.0,
+        "stakes_coefficient_home": 1.0
       },
       "power_rating_implied_spread": -6.58,
       "neutral_site": false,
@@ -766,14 +785,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 -115 (12/20)",
-      "spread_current_raw": -3.0,
+      "spread_current": "-2.5 -108 (12/22)",
+      "spread_current_raw": -2.5,
       "spread_history": [
+        "-2.5 -105 (12/22)",
+        "-2.5 -106 (12/22)",
+        "-3.0 -115 (12/20)",
         "-2.5 -110 (12/15)",
         "+6.5 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-105.0) (12/20)",
+      "total_current": "O/U 40.5 (-115.0) (12/22)",
       "total_history": [
+        "O/U 40.5 (-105.0) (12/20)",
         "O/U 41.5 (-114.0) (12/19)",
         "O/U 41.5 (-110.0) (12/15)",
         "O/U 40.5 (-110.0) (8/31)"
@@ -789,16 +812,17 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.397,
-      "away_win_probability": 0.603,
+      "home_win_probability": 0.401,
+      "away_win_probability": 0.599,
       "favored": "CAR",
-      "raw_strength_score": -0.42,
+      "raw_strength_score": -0.4,
       "feature_breakdown": {
         "rank_coefficient_home": -0.5,
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
-        "streak_coefficient_home": 1.0
+        "streak_coefficient_home": 1.0,
+        "stakes_coefficient_home": 1.0
       },
       "power_rating_implied_spread": 6.0,
       "neutral_site": false,
@@ -908,8 +932,9 @@
         "-2.5 -115 (12/15)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 51.5 (-105.0) (12/21)",
+      "total_current": "O/U 51.5 (-115.0) (12/22)",
       "total_history": [
+        "O/U 51.5 (-105.0) (12/21)",
         "O/U 51.5 (-115.0) (12/20)",
         "O/U 49.5 (-116.0) (12/19)",
         "O/U 49.5 (-115.0) (12/18)",
@@ -928,18 +953,18 @@
       "gameday": "2026-12-27",
       "gametime": "16:25",
       "weekday": "Sunday",
-      "home_win_probability": 0.414,
-      "away_win_probability": 0.586,
+      "home_win_probability": 0.354,
+      "away_win_probability": 0.646,
       "favored": "SF",
-      "raw_strength_score": -0.35,
+      "raw_strength_score": -0.6,
       "feature_breakdown": {
-        "rank_coefficient_home": -0.5,
+        "rank_coefficient_home": -1.0,
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
         "rest_coefficient_home": -1.0,
         "road_trip_coefficient_home": -1.0,
-        "streak_coefficient_home": 0.5,
+        "streak_coefficient_home": 1.0,
         "stakes_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 2.0,
@@ -975,16 +1000,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+2.5 -104 (12/19)",
-      "spread_current_raw": 2.5,
+      "spread_current": "+3.0 -105 (12/22)",
+      "spread_current_raw": 3.0,
       "spread_history": [
+        "+2.5 -104 (12/19)",
         "+2.5 -106 (12/18)",
         "+2.5 -110 (12/18)",
         "+2.5 +100 (12/15)",
         "-3.0 +100 (8/31)"
       ],
-      "total_current": "O/U 48.5 (+100.0) (12/18)",
+      "total_current": "O/U 47.5 (-104.0) (12/22)",
       "total_history": [
+        "O/U 47.5 (-105.0) (12/22)",
+        "O/U 48.5 (+100.0) (12/18)",
         "O/U 48.5 (-112.0) (12/18)",
         "O/U 48.5 (-115.0) (12/15)",
         "O/U 46.5 (-110.0) (8/31)"
@@ -1047,15 +1075,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -110 (12/20)",
+      "spread_current": "+3.5 -105 (12/22)",
       "spread_current_raw": 3.5,
       "spread_history": [
+        "+3.5 -108 (12/22)",
+        "+3.5 -110 (12/20)",
         "+3.5 -105 (12/17)",
         "+3.5 -115 (12/15)",
         "-3.0 -102 (8/31)"
       ],
-      "total_current": "O/U 54.5 (-105.0) (12/21)",
+      "total_current": "O/U 54.5 (-110.0) (12/22)",
       "total_history": [
+        "O/U 54.5 (-105.0) (12/21)",
         "O/U 54.5 (-110.0) (12/20)",
         "O/U 55.5 (-110.0) (12/15)",
         "O/U 51.5 (-110.0) (8/31)"
@@ -1121,14 +1152,16 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-6.5 -105 (12/21)",
-      "spread_current_raw": -6.5,
+      "spread_current": "-5.5 -115 (12/22)",
+      "spread_current_raw": -5.5,
       "spread_history": [
+        "-6.5 -105 (12/21)",
         "-6.5 -110 (12/15)",
         "-4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 48.5 (-115.0) (12/21)",
+      "total_current": "O/U 49.5 (-115.0) (12/22)",
       "total_history": [
+        "O/U 48.5 (-115.0) (12/21)",
         "O/U 48.5 (-110.0) (12/21)",
         "O/U 49.5 (-110.0) (8/31)"
       ],
