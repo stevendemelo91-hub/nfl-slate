@@ -655,8 +655,9 @@
       "spread_current": "+3.5 -110 (8/31)",
       "spread_current_raw": 3.5,
       "spread_history": [],
-      "total_current": "O/U 42.5 (-115.0) (12/22)",
+      "total_current": "O/U 41.5 (-115.0) (12/23)",
       "total_history": [
+        "O/U 42.5 (-115.0) (12/22)",
         "O/U 39.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -720,8 +721,9 @@
       "spread_history": [
         "+4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-115.0) (12/22)",
+      "total_current": "O/U 41.5 (-110.0) (12/23)",
       "total_history": [
+        "O/U 42.5 (-115.0) (12/22)",
         "O/U 48.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -763,8 +765,8 @@
         },
         {
           "team": "PIT",
-          "depth_chart_starter": "Mason Rudolph",
-          "normal_starter_used_for_elite_check": "Mason Rudolph",
+          "depth_chart_starter": "Will Howard",
+          "normal_starter_used_for_elite_check": "Will Howard",
           "is_elite_starter": false,
           "backup_starting": false,
           "rookie_starting": false,
@@ -966,8 +968,8 @@
         },
         {
           "team": "PHI",
-          "depth_chart_starter": "Joe Milton III",
-          "normal_starter_used_for_elite_check": "Joe Milton III",
+          "depth_chart_starter": "Tanner McKee",
+          "normal_starter_used_for_elite_check": "Tanner McKee",
           "is_elite_starter": false,
           "backup_starting": false,
           "rookie_starting": false,
@@ -983,9 +985,11 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-15.5 -120 (12/22)",
-      "spread_current_raw": -15.5,
+      "spread_current": "-17.5 -105 (12/23)",
+      "spread_current_raw": -17.5,
       "spread_history": [
+        "-16.5 -120 (12/23)",
+        "-15.5 -120 (12/22)",
         "-1.5 -110 (8/31)"
       ],
       "total_current": "O/U 45.5 (-110.0) (8/31)",
