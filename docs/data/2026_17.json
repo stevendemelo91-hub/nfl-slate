@@ -77,6 +77,139 @@
       "is_final": false
     },
     {
+      "game_id": "2026_17_WAS_JAX",
+      "home_team": "JAX",
+      "away_team": "WAS",
+      "gameday": "2027-01-02",
+      "gametime": "16:30",
+      "weekday": "Saturday",
+      "home_win_probability": 0.694,
+      "away_win_probability": 0.306,
+      "favored": "JAX",
+      "raw_strength_score": 0.82,
+      "feature_breakdown": {
+        "rank_coefficient_home": 0.5,
+        "third_down_coefficient_home": 1.0,
+        "ypp_off_coefficient_home": 1.0,
+        "ypp_def_coefficient_home": 1.0,
+        "rest_coefficient_home": -0.5,
+        "road_trip_coefficient_home": 1.0,
+        "streak_coefficient_home": -0.5,
+        "stakes_coefficient_home": -1.0
+      },
+      "power_rating_implied_spread": 5.42,
+      "neutral_site": false,
+      "qb_candidates": [
+        {
+          "team": "JAX",
+          "depth_chart_starter": "Trevor Lawrence",
+          "normal_starter_used_for_elite_check": "Trevor Lawrence",
+          "is_elite_starter": false,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        },
+        {
+          "team": "WAS",
+          "depth_chart_starter": "Jayden Daniels",
+          "normal_starter_used_for_elite_check": "Jayden Daniels",
+          "is_elite_starter": false,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        }
+      ],
+      "home_injuries": [],
+      "away_injuries": [],
+      "situational_note": "",
+      "player_impact_entries": {
+        "home": [],
+        "away": []
+      },
+      "spread_current": "-7.5 -115 (12/22)",
+      "spread_current_raw": -7.5,
+      "spread_history": [
+        "-3.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 46.5 (-110.0) (12/22)",
+      "total_history": [
+        "O/U 48.5 (-110.0) (8/31)"
+      ],
+      "home_score": null,
+      "away_score": null,
+      "is_final": false
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "home_team": "LAC",
+      "away_team": "KC",
+      "gameday": "2027-01-02",
+      "gametime": "20:00",
+      "weekday": "Saturday",
+      "home_win_probability": 0.407,
+      "away_win_probability": 0.593,
+      "favored": "KC",
+      "raw_strength_score": -0.38,
+      "feature_breakdown": {
+        "rank_coefficient_home": -1.0,
+        "third_down_coefficient_home": -1.0,
+        "ypp_off_coefficient_home": -1.0,
+        "ypp_def_coefficient_home": -1.0,
+        "turnover_coefficient_home": -1.0,
+        "streak_coefficient_home": -0.5,
+        "stakes_coefficient_home": -1.0
+      },
+      "power_rating_implied_spread": 1.42,
+      "neutral_site": false,
+      "qb_candidates": [
+        {
+          "team": "LAC",
+          "depth_chart_starter": "Justin Herbert",
+          "normal_starter_used_for_elite_check": "Justin Herbert",
+          "is_elite_starter": false,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        },
+        {
+          "team": "KC",
+          "depth_chart_starter": "Patrick Mahomes",
+          "normal_starter_used_for_elite_check": "Patrick Mahomes",
+          "is_elite_starter": true,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        }
+      ],
+      "home_injuries": [],
+      "away_injuries": [],
+      "situational_note": "",
+      "player_impact_entries": {
+        "home": [],
+        "away": []
+      },
+      "spread_current": "+8.5 -116 (12/22)",
+      "spread_current_raw": 8.5,
+      "spread_history": [
+        "-1.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 46.5 (-105.0) (12/22)",
+      "total_history": [
+        "O/U 45.5 (-110.0) (8/31)"
+      ],
+      "home_score": null,
+      "away_score": null,
+      "is_final": false
+    },
+    {
       "game_id": "2026_17_NO_ATL",
       "home_team": "ATL",
       "away_team": "NO",
@@ -194,8 +327,9 @@
       "spread_history": [
         "+5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 44.5 (-115.0) (12/22)",
+      "total_current": "O/U 45.5 (-110.0) (12/24)",
       "total_history": [
+        "O/U 44.5 (-115.0) (12/22)",
         "O/U 42.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -209,14 +343,15 @@
       "gameday": "2027-01-03",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.657,
-      "away_win_probability": 0.343,
+      "home_win_probability": 0.648,
+      "away_win_probability": 0.352,
       "favored": "CLE",
-      "raw_strength_score": 0.65,
+      "raw_strength_score": 0.61,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": 1.0,
+        "rest_coefficient_home": -0.5,
         "road_trip_coefficient_home": 0.5,
         "stakes_coefficient_home": 1.0
       },
@@ -336,138 +471,6 @@
       "is_final": false
     },
     {
-      "game_id": "2026_17_WAS_JAX",
-      "home_team": "JAX",
-      "away_team": "WAS",
-      "gameday": "2027-01-03",
-      "gametime": "13:00",
-      "weekday": "Sunday",
-      "home_win_probability": 0.702,
-      "away_win_probability": 0.298,
-      "favored": "JAX",
-      "raw_strength_score": 0.86,
-      "feature_breakdown": {
-        "rank_coefficient_home": 0.5,
-        "third_down_coefficient_home": 1.0,
-        "ypp_off_coefficient_home": 1.0,
-        "ypp_def_coefficient_home": 1.0,
-        "road_trip_coefficient_home": 1.0,
-        "streak_coefficient_home": -0.5,
-        "stakes_coefficient_home": -1.0
-      },
-      "power_rating_implied_spread": 5.42,
-      "neutral_site": false,
-      "qb_candidates": [
-        {
-          "team": "JAX",
-          "depth_chart_starter": "Trevor Lawrence",
-          "normal_starter_used_for_elite_check": "Trevor Lawrence",
-          "is_elite_starter": false,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        },
-        {
-          "team": "WAS",
-          "depth_chart_starter": "Jayden Daniels",
-          "normal_starter_used_for_elite_check": "Jayden Daniels",
-          "is_elite_starter": false,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        }
-      ],
-      "home_injuries": [],
-      "away_injuries": [],
-      "situational_note": "",
-      "player_impact_entries": {
-        "home": [],
-        "away": []
-      },
-      "spread_current": "-7.5 -115 (12/22)",
-      "spread_current_raw": -7.5,
-      "spread_history": [
-        "-3.5 -110 (8/31)"
-      ],
-      "total_current": "O/U 46.5 (-110.0) (12/22)",
-      "total_history": [
-        "O/U 48.5 (-110.0) (8/31)"
-      ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
-    },
-    {
-      "game_id": "2026_17_KC_LAC",
-      "home_team": "LAC",
-      "away_team": "KC",
-      "gameday": "2027-01-03",
-      "gametime": "13:00",
-      "weekday": "Sunday",
-      "home_win_probability": 0.407,
-      "away_win_probability": 0.593,
-      "favored": "KC",
-      "raw_strength_score": -0.38,
-      "feature_breakdown": {
-        "rank_coefficient_home": -1.0,
-        "third_down_coefficient_home": -1.0,
-        "ypp_off_coefficient_home": -1.0,
-        "ypp_def_coefficient_home": -1.0,
-        "turnover_coefficient_home": -1.0,
-        "streak_coefficient_home": -0.5,
-        "stakes_coefficient_home": -1.0
-      },
-      "power_rating_implied_spread": 1.42,
-      "neutral_site": false,
-      "qb_candidates": [
-        {
-          "team": "LAC",
-          "depth_chart_starter": "Justin Herbert",
-          "normal_starter_used_for_elite_check": "Justin Herbert",
-          "is_elite_starter": false,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        },
-        {
-          "team": "KC",
-          "depth_chart_starter": "Patrick Mahomes",
-          "normal_starter_used_for_elite_check": "Patrick Mahomes",
-          "is_elite_starter": true,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        }
-      ],
-      "home_injuries": [],
-      "away_injuries": [],
-      "situational_note": "",
-      "player_impact_entries": {
-        "home": [],
-        "away": []
-      },
-      "spread_current": "+8.5 -116 (12/22)",
-      "spread_current_raw": 8.5,
-      "spread_history": [
-        "-1.5 -110 (8/31)"
-      ],
-      "total_current": "O/U 46.5 (-105.0) (12/22)",
-      "total_history": [
-        "O/U 45.5 (-110.0) (8/31)"
-      ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
-    },
-    {
       "game_id": "2026_17_BUF_MIA",
       "home_team": "MIA",
       "away_team": "BUF",
@@ -533,89 +536,23 @@
       "is_final": false
     },
     {
-      "game_id": "2026_17_DEN_NE",
-      "home_team": "NE",
-      "away_team": "DEN",
-      "gameday": "2027-01-03",
-      "gametime": "13:00",
-      "weekday": "Sunday",
-      "home_win_probability": 0.574,
-      "away_win_probability": 0.426,
-      "favored": "NE",
-      "raw_strength_score": 0.3,
-      "feature_breakdown": {
-        "rank_coefficient_home": 0.5,
-        "third_down_coefficient_home": 1.0,
-        "ypp_off_coefficient_home": 1.0,
-        "ypp_def_coefficient_home": -1.0,
-        "turnover_coefficient_home": -1.0,
-        "rest_coefficient_home": -0.5,
-        "road_trip_coefficient_home": 1.0,
-        "streak_coefficient_home": 0.5
-      },
-      "power_rating_implied_spread": 3.17,
-      "neutral_site": false,
-      "qb_candidates": [
-        {
-          "team": "NE",
-          "depth_chart_starter": "Tommy DeVito",
-          "normal_starter_used_for_elite_check": "Tommy DeVito",
-          "is_elite_starter": false,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        },
-        {
-          "team": "DEN",
-          "depth_chart_starter": "Bo Nix",
-          "normal_starter_used_for_elite_check": "Bo Nix",
-          "is_elite_starter": false,
-          "backup_starting": false,
-          "rookie_starting": false,
-          "qb_value": 0.0,
-          "notes": [],
-          "depth_chart_conflict": null
-        }
-      ],
-      "home_injuries": [],
-      "away_injuries": [],
-      "situational_note": "",
-      "player_impact_entries": {
-        "home": [],
-        "away": []
-      },
-      "spread_current": "+3.5 -120 (12/22)",
-      "spread_current_raw": 3.5,
-      "spread_history": [
-        "-2.5 -110 (8/31)"
-      ],
-      "total_current": "O/U 38.5 (-110.0) (12/22)",
-      "total_history": [
-        "O/U 42.5 (-110.0) (8/31)"
-      ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
-    },
-    {
       "game_id": "2026_17_MIN_NYJ",
       "home_team": "NYJ",
       "away_team": "MIN",
       "gameday": "2027-01-03",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.569,
-      "away_win_probability": 0.431,
+      "home_win_probability": 0.559,
+      "away_win_probability": 0.441,
       "favored": "NYJ",
-      "raw_strength_score": 0.28,
+      "raw_strength_score": 0.24,
       "feature_breakdown": {
         "rank_coefficient_home": 1.0,
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": -1.0,
         "turnover_coefficient_home": -1.0,
+        "rest_coefficient_home": -0.5,
         "road_trip_coefficient_home": 0.5,
         "stakes_coefficient_home": 1.0
       },
@@ -935,7 +872,7 @@
       "home_team": "SF",
       "away_team": "PHI",
       "gameday": "2027-01-03",
-      "gametime": "20:20",
+      "gametime": "16:25",
       "weekday": "Sunday",
       "home_win_probability": 0.791,
       "away_win_probability": 0.209,
@@ -994,6 +931,73 @@
       ],
       "total_current": "O/U 45.5 (-110.0) (8/31)",
       "total_history": [],
+      "home_score": null,
+      "away_score": null,
+      "is_final": false
+    },
+    {
+      "game_id": "2026_17_DEN_NE",
+      "home_team": "NE",
+      "away_team": "DEN",
+      "gameday": "2027-01-03",
+      "gametime": "20:20",
+      "weekday": "Sunday",
+      "home_win_probability": 0.574,
+      "away_win_probability": 0.426,
+      "favored": "NE",
+      "raw_strength_score": 0.3,
+      "feature_breakdown": {
+        "rank_coefficient_home": 0.5,
+        "third_down_coefficient_home": 1.0,
+        "ypp_off_coefficient_home": 1.0,
+        "ypp_def_coefficient_home": -1.0,
+        "turnover_coefficient_home": -1.0,
+        "rest_coefficient_home": -0.5,
+        "road_trip_coefficient_home": 1.0,
+        "streak_coefficient_home": 0.5
+      },
+      "power_rating_implied_spread": 3.17,
+      "neutral_site": false,
+      "qb_candidates": [
+        {
+          "team": "NE",
+          "depth_chart_starter": "Tommy DeVito",
+          "normal_starter_used_for_elite_check": "Tommy DeVito",
+          "is_elite_starter": false,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        },
+        {
+          "team": "DEN",
+          "depth_chart_starter": "Bo Nix",
+          "normal_starter_used_for_elite_check": "Bo Nix",
+          "is_elite_starter": false,
+          "backup_starting": false,
+          "rookie_starting": false,
+          "qb_value": 0.0,
+          "notes": [],
+          "depth_chart_conflict": null
+        }
+      ],
+      "home_injuries": [],
+      "away_injuries": [],
+      "situational_note": "",
+      "player_impact_entries": {
+        "home": [],
+        "away": []
+      },
+      "spread_current": "+3.5 -120 (12/22)",
+      "spread_current_raw": 3.5,
+      "spread_history": [
+        "-2.5 -110 (8/31)"
+      ],
+      "total_current": "O/U 38.5 (-110.0) (12/22)",
+      "total_history": [
+        "O/U 42.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
