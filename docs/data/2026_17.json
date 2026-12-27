@@ -277,15 +277,14 @@
       "gameday": "2027-01-03",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.594,
-      "away_win_probability": 0.406,
+      "home_win_probability": 0.547,
+      "away_win_probability": 0.453,
       "favored": "CAR",
-      "raw_strength_score": 0.38,
+      "raw_strength_score": 0.19,
       "feature_breakdown": {
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": -1.0,
-        "turnover_coefficient_home": 1.0,
         "rest_coefficient_home": -0.5,
         "road_trip_coefficient_home": 0.5
       },
@@ -409,10 +408,10 @@
       "gameday": "2027-01-03",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.717,
-      "away_win_probability": 0.283,
+      "home_win_probability": 0.721,
+      "away_win_probability": 0.279,
       "favored": "DAL",
-      "raw_strength_score": 0.93,
+      "raw_strength_score": 0.95,
       "feature_breakdown": {
         "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
@@ -421,6 +420,7 @@
         "rest_coefficient_home": 0.5,
         "road_trip_coefficient_home": 1.0,
         "streak_coefficient_home": 0.5,
+        "stakes_coefficient_home": 1.0,
         "qb_coefficient_home": 1.0
       },
       "power_rating_implied_spread": 5.92,
@@ -611,18 +611,17 @@
       "gameday": "2027-01-03",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.414,
-      "away_win_probability": 0.586,
+      "home_win_probability": 0.41,
+      "away_win_probability": 0.59,
       "favored": "LA",
-      "raw_strength_score": -0.35,
+      "raw_strength_score": -0.36,
       "feature_breakdown": {
         "rank_coefficient_home": -1.0,
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": -1.0,
         "rest_coefficient_home": -0.5,
-        "road_trip_coefficient_home": 0.5,
-        "stakes_coefficient_home": 1.0
+        "road_trip_coefficient_home": 0.5
       },
       "power_rating_implied_spread": -5.08,
       "neutral_site": false,
@@ -657,13 +656,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+4.5 -115 (12/22)",
-      "spread_current_raw": 4.5,
+      "spread_current": "+3.0 -110 (12/26)",
+      "spread_current_raw": 3.0,
       "spread_history": [
+        "+3.5 -105 (12/26)",
+        "+3.5 -110 (12/25)",
+        "+4.5 -115 (12/22)",
         "+4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-110.0) (12/23)",
+      "total_current": "O/U 40.5 (-115.0) (12/25)",
       "total_history": [
+        "O/U 41.5 (-110.0) (12/23)",
         "O/U 42.5 (-115.0) (12/22)",
         "O/U 48.5 (-110.0) (8/31)"
       ],
@@ -810,19 +813,19 @@
       "gameday": "2027-01-03",
       "gametime": "16:25",
       "weekday": "Sunday",
-      "home_win_probability": 0.433,
-      "away_win_probability": 0.567,
+      "home_win_probability": 0.409,
+      "away_win_probability": 0.591,
       "favored": "DET",
-      "raw_strength_score": -0.27,
+      "raw_strength_score": -0.37,
       "feature_breakdown": {
-        "rank_coefficient_home": -0.5,
+        "rank_coefficient_home": -1.0,
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": -1.0,
         "rest_coefficient_home": 1.0,
         "road_trip_coefficient_home": 0.5,
         "streak_coefficient_home": 0.5,
-        "stakes_coefficient_home": 1.0,
+        "stakes_coefficient_home": 2.0,
         "qb_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 0.67,
@@ -865,8 +868,9 @@
       "spread_history": [
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 52.5 (-105.0) (12/22)",
+      "total_current": "O/U 51.5 (-115.0) (12/26)",
       "total_history": [
+        "O/U 52.5 (-105.0) (12/22)",
         "O/U 49.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -948,10 +952,10 @@
       "gameday": "2027-01-03",
       "gametime": "20:20",
       "weekday": "Sunday",
-      "home_win_probability": 0.574,
-      "away_win_probability": 0.426,
+      "home_win_probability": 0.608,
+      "away_win_probability": 0.392,
       "favored": "NE",
-      "raw_strength_score": 0.3,
+      "raw_strength_score": 0.44,
       "feature_breakdown": {
         "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
@@ -959,8 +963,7 @@
         "ypp_def_coefficient_home": -1.0,
         "turnover_coefficient_home": -1.0,
         "rest_coefficient_home": -0.5,
-        "road_trip_coefficient_home": 1.0,
-        "streak_coefficient_home": 0.5
+        "road_trip_coefficient_home": 1.0
       },
       "power_rating_implied_spread": 3.17,
       "neutral_site": false,
@@ -1018,12 +1021,12 @@
       "gameday": "2027-01-04",
       "gametime": "20:15",
       "weekday": "Monday",
-      "home_win_probability": 0.711,
-      "away_win_probability": 0.289,
+      "home_win_probability": 0.687,
+      "away_win_probability": 0.313,
       "favored": "GB",
-      "raw_strength_score": 0.9,
+      "raw_strength_score": 0.79,
       "feature_breakdown": {
-        "rank_coefficient_home": 1.0,
+        "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": 1.0,
