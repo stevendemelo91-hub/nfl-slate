@@ -1267,16 +1267,17 @@
       "gameday": "2026-12-26",
       "gametime": "16:30",
       "weekday": "Saturday",
-      "home_win_probability": 0.435,
-      "away_win_probability": 0.565,
+      "home_win_probability": 0.401,
+      "away_win_probability": 0.599,
       "favored": "CIN",
-      "raw_strength_score": -0.26,
+      "raw_strength_score": -0.4,
       "feature_breakdown": {
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
         "turnover_coefficient_home": -1.0,
         "road_trip_coefficient_home": 1.0,
+        "streak_coefficient_home": 0.5,
         "stakes_coefficient_home": -1.0
       },
       "power_rating_implied_spread": -1.58,
@@ -1587,15 +1588,16 @@
       "gameday": "2026-12-26",
       "gametime": "20:00",
       "weekday": "Saturday",
-      "home_win_probability": 0.572,
-      "away_win_probability": 0.428,
+      "home_win_probability": 0.537,
+      "away_win_probability": 0.463,
       "favored": "MIN",
-      "raw_strength_score": 0.29,
+      "raw_strength_score": 0.15,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
         "road_trip_coefficient_home": 0.5,
+        "streak_coefficient_home": 0.5,
         "stakes_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 4.17,
@@ -1845,9 +1847,9 @@
         "O/U 42.5 (-110.0) (12/15)",
         "O/U 46.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 10.0,
+      "away_score": 17.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_TB_ATL",
@@ -2086,17 +2088,22 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -105 (12/25)",
-      "spread_current_raw": 3.0,
+      "spread_current": "+14.5 -172 (12/27)",
+      "spread_current_raw": 14.5,
       "spread_history": [
+        "+3.5 -120 (12/27)",
+        "+3.5 -115 (12/26)",
+        "+3.0 -105 (12/25)",
         "+3.0 -115 (12/22)",
         "+3.0 -110 (12/21)",
         "+2.5 +102 (12/20)",
         "+3.5 -105 (12/15)",
         "+1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-110.0) (12/25)",
+      "total_current": "O/U 38.5 (-192.0) (12/27)",
       "total_history": [
+        "O/U 40.5 (-115.0) (12/27)",
+        "O/U 41.5 (-110.0) (12/25)",
         "O/U 42.5 (-105.0) (12/25)",
         "O/U 42.5 (-115.0) (12/22)",
         "O/U 42.5 (-108.0) (12/21)",
@@ -2104,9 +2111,9 @@
         "O/U 42.5 (-110.0) (12/15)",
         "O/U 45.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 9.0,
+      "away_score": 26.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_CLE_BAL",
@@ -2115,16 +2122,16 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.428,
-      "away_win_probability": 0.572,
+      "home_win_probability": 0.498,
+      "away_win_probability": 0.502,
       "favored": "CLE",
-      "raw_strength_score": -0.29,
+      "raw_strength_score": -0.01,
       "feature_breakdown": {
         "third_down_coefficient_home": -1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": -1.0,
         "road_trip_coefficient_home": 0.5,
-        "streak_coefficient_home": 0.5,
+        "streak_coefficient_home": -0.5,
         "stakes_coefficient_home": -1.0,
         "qb_coefficient_home": -1.0
       },
@@ -2202,6 +2209,34 @@
             }
           ],
           "usage_note": "87% def. snaps"
+        },
+        {
+          "name": "Jaylinn Hawkins",
+          "position": "S",
+          "status": "Out",
+          "trend": [
+            {
+              "date": "2026-12-25",
+              "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-26",
+              "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-27",
+              "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
+              "practice_status": "Full Participation in Practice"
+            }
+          ],
+          "usage_note": "94% def. snaps"
         },
         {
           "name": "Kyle Hamilton",
@@ -2339,7 +2374,7 @@
         {
           "name": "Quincy Williams",
           "position": "LB",
-          "status": "Questionable",
+          "status": "Limited (practice) - Concussion",
           "trend": [
             {
               "date": "2026-12-25",
@@ -2354,6 +2389,11 @@
             {
               "date": "2026-12-27",
               "report_status": "Questionable",
+              "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": null,
               "practice_status": "Limited Participation in Practice"
             }
           ],
@@ -2401,24 +2441,28 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 -108 (12/26)",
-      "spread_current_raw": -3.0,
+      "spread_current": "-13.5 -174 (12/27)",
+      "spread_current_raw": -13.5,
       "spread_history": [
+        "-3.0 -108 (12/26)",
         "-3.0 -110 (12/23)",
         "-2.5 -114 (12/20)",
         "-1.5 -105 (12/19)",
         "-1.5 -110 (12/15)",
         "-10.0 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-105.0) (12/22)",
+      "total_current": "O/U 33.5 (+112.0) (12/27)",
       "total_history": [
+        "O/U 42.5 (-110.0) (12/27)",
+        "O/U 41.5 (-110.0) (12/26)",
+        "O/U 41.5 (-105.0) (12/22)",
         "O/U 40.5 (-114.0) (12/20)",
         "O/U 42.5 (-105.0) (12/15)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 23.0,
+      "away_score": 20.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_LAC_MIA",
@@ -2688,25 +2732,28 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 +100 (12/22)",
-      "spread_current_raw": 3.5,
+      "spread_current": "+5.5 +118 (12/27)",
+      "spread_current_raw": 5.5,
       "spread_history": [
+        "+3.5 +100 (12/22)",
         "+4.5 -115 (12/21)",
         "+3.5 -105 (12/20)",
         "+3.5 -106 (12/18)",
         "+3.5 -115 (12/15)",
         "+7.0 -108 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-110.0) (12/24)",
+      "total_current": "O/U 39.5 (+100.0) (12/27)",
       "total_history": [
+        "O/U 42.5 (-112.0) (12/27)",
+        "O/U 41.5 (-110.0) (12/24)",
         "O/U 41.5 (-105.0) (12/21)",
         "O/U 41.5 (-115.0) (12/20)",
         "O/U 42.5 (-110.0) (12/15)",
         "O/U 45.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 20.0,
+      "away_score": 22.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -2715,15 +2762,16 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.576,
-      "away_win_probability": 0.424,
+      "home_win_probability": 0.643,
+      "away_win_probability": 0.357,
       "favored": "NO",
-      "raw_strength_score": 0.31,
+      "raw_strength_score": 0.59,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": -1.0,
         "ypp_def_coefficient_home": 1.0,
-        "road_trip_coefficient_home": 0.5
+        "road_trip_coefficient_home": 0.5,
+        "streak_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 2.92,
       "neutral_site": false,
@@ -2800,6 +2848,19 @@
             }
           ],
           "usage_note": "14% def. snaps"
+        },
+        {
+          "name": "Vernon Broughton",
+          "position": "DT",
+          "status": "Questionable",
+          "trend": [
+            {
+              "date": "2026-12-28",
+              "report_status": "Questionable",
+              "practice_status": null
+            }
+          ],
+          "usage_note": "34% def. snaps"
         },
         {
           "name": "Tyler Shough",
@@ -2948,22 +3009,26 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-6.5 -110 (12/25)",
-      "spread_current_raw": -6.5,
+      "spread_current": "-15.5 +104 (12/27)",
+      "spread_current_raw": -15.5,
       "spread_history": [
+        "-7.0 -110 (12/26)",
+        "-6.5 -110 (12/25)",
         "-6.5 -105 (12/22)",
         "-5.5 -115 (12/21)",
         "-4.5 -115 (12/20)",
         "-3.0 -110 (12/15)",
         "-5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 44.5 (-115.0) (12/24)",
+      "total_current": "O/U 57.5 (-106.0) (12/27)",
       "total_history": [
+        "O/U 44.5 (-110.0) (12/27)",
+        "O/U 44.5 (-115.0) (12/24)",
         "O/U 44.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 41.0,
+      "away_score": 16.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_NE_NYJ",
@@ -2972,10 +3037,10 @@
       "gameday": "2026-12-27",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.487,
-      "away_win_probability": 0.513,
-      "favored": "NE",
-      "raw_strength_score": -0.05,
+      "home_win_probability": 0.522,
+      "away_win_probability": 0.478,
+      "favored": "NYJ",
+      "raw_strength_score": 0.09,
       "feature_breakdown": {
         "rank_coefficient_home": -0.5,
         "third_down_coefficient_home": -1.0,
@@ -2983,6 +3048,7 @@
         "ypp_def_coefficient_home": 1.0,
         "rest_coefficient_home": 0.5,
         "road_trip_coefficient_home": -1.0,
+        "streak_coefficient_home": -0.5,
         "stakes_coefficient_home": 1.0
       },
       "power_rating_implied_spread": -6.58,
@@ -3015,7 +3081,7 @@
         {
           "name": "Dylan Parham",
           "position": "G",
-          "status": "Questionable",
+          "status": "Doubtful",
           "trend": [
             {
               "date": "2026-12-25",
@@ -3025,6 +3091,11 @@
             {
               "date": "2026-12-27",
               "report_status": "Questionable",
+              "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Doubtful",
               "practice_status": "Limited Participation in Practice"
             }
           ],
@@ -3164,6 +3235,19 @@
           "usage_note": null
         },
         {
+          "name": "Christian Gonzalez",
+          "position": "CB",
+          "status": "Questionable",
+          "trend": [
+            {
+              "date": "2026-12-28",
+              "report_status": "Questionable",
+              "practice_status": null
+            }
+          ],
+          "usage_note": "91% def. snaps"
+        },
+        {
           "name": "Drake Maye",
           "position": "QB",
           "status": "Out",
@@ -3205,9 +3289,11 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -120 (12/24)",
-      "spread_current_raw": -2.5,
+      "spread_current": "-30.5 -136 (12/27)",
+      "spread_current_raw": -30.5,
       "spread_history": [
+        "-2.5 -115 (12/27)",
+        "-2.5 -120 (12/24)",
         "-2.5 -116 (12/23)",
         "-2.5 -108 (12/22)",
         "-2.5 -105 (12/22)",
@@ -3216,16 +3302,17 @@
         "-2.5 -110 (12/15)",
         "+6.5 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-115.0) (12/22)",
+      "total_current": "O/U 38.5 (+106.0) (12/27)",
       "total_history": [
+        "O/U 40.5 (-115.0) (12/22)",
         "O/U 40.5 (-105.0) (12/20)",
         "O/U 41.5 (-114.0) (12/19)",
         "O/U 41.5 (-110.0) (12/15)",
         "O/U 40.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 34.0,
+      "away_score": 0.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_CAR_PIT",
@@ -3274,29 +3361,6 @@
       ],
       "home_injuries": [
         {
-          "name": "Chris Boswell",
-          "position": "K",
-          "status": "Questionable",
-          "trend": [
-            {
-              "date": "2026-12-25",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            },
-            {
-              "date": "2026-12-26",
-              "report_status": null,
-              "practice_status": "Full Participation in Practice"
-            },
-            {
-              "date": "2026-12-27",
-              "report_status": "Questionable",
-              "practice_status": "Full Participation in Practice"
-            }
-          ],
-          "usage_note": "0% off. snaps"
-        },
-        {
           "name": "Mason Rudolph",
           "position": "QB",
           "status": "Out",
@@ -3335,7 +3399,7 @@
         {
           "name": "Pat Freiermuth",
           "position": "TE",
-          "status": "Questionable",
+          "status": "Out",
           "trend": [
             {
               "date": "2026-12-25",
@@ -3345,28 +3409,15 @@
             {
               "date": "2026-12-27",
               "report_status": "Questionable",
+              "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
               "practice_status": "Did Not Participate In Practice"
             }
           ],
           "usage_note": "10% target share (16 gm) &middot; 51% off. snaps"
-        },
-        {
-          "name": "Nick Herbig",
-          "position": "LB",
-          "status": "Questionable",
-          "trend": [
-            {
-              "date": "2026-12-25",
-              "report_status": null,
-              "practice_status": "Did Not Participate In Practice"
-            },
-            {
-              "date": "2026-12-27",
-              "report_status": "Questionable",
-              "practice_status": "Full Participation in Practice"
-            }
-          ],
-          "usage_note": "58% def. snaps"
         },
         {
           "name": "Mason McCormick",
@@ -3533,23 +3584,27 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -115 (12/24)",
-      "spread_current_raw": 3.0,
+      "spread_current": "+9.5 +110 (12/27)",
+      "spread_current_raw": 9.5,
       "spread_history": [
+        "+2.5 +100 (12/27)",
+        "+3.0 -115 (12/24)",
         "+3.0 -110 (12/21)",
         "+2.5 -115 (12/20)",
         "-2.5 -105 (12/15)",
         "-3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 42.5 (-115.0) (12/21)",
+      "total_current": "O/U 19.5 (-102.0) (12/27)",
       "total_history": [
+        "O/U 42.5 (-116.0) (12/27)",
+        "O/U 42.5 (-115.0) (12/21)",
         "O/U 43.5 (-105.0) (12/20)",
         "O/U 42.5 (-115.0) (12/15)",
         "O/U 41.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 6.0,
+      "away_score": 16.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_TEN_LV",
@@ -3558,15 +3613,14 @@
       "gameday": "2026-12-27",
       "gametime": "16:05",
       "weekday": "Sunday",
-      "home_win_probability": 0.618,
-      "away_win_probability": 0.382,
+      "home_win_probability": 0.651,
+      "away_win_probability": 0.349,
       "favored": "LV",
-      "raw_strength_score": 0.48,
+      "raw_strength_score": 0.62,
       "feature_breakdown": {
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": -1.0,
-        "streak_coefficient_home": 0.5,
         "stakes_coefficient_home": 2.0
       },
       "power_rating_implied_spread": 1.42,
@@ -3766,16 +3820,21 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.0 -105 (12/24)",
-      "spread_current_raw": -3.0,
+      "spread_current": "-2.5 -120 (12/27)",
+      "spread_current_raw": -2.5,
       "spread_history": [
+        "-3.0 -108 (12/27)",
+        "-3.0 -105 (12/24)",
         "-2.5 -120 (12/21)",
         "-2.5 -110 (12/20)",
         "-2.5 -115 (12/15)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 51.5 (-115.0) (12/22)",
+      "total_current": "O/U 51.5 (-115.0) (12/27)",
       "total_history": [
+        "O/U 51.5 (-105.0) (12/27)",
+        "O/U 51.5 (-110.0) (12/26)",
+        "O/U 51.5 (-115.0) (12/22)",
         "O/U 51.5 (-105.0) (12/21)",
         "O/U 51.5 (-115.0) (12/20)",
         "O/U 49.5 (-116.0) (12/19)",
@@ -3784,9 +3843,9 @@
         "O/U 48.5 (-115.0) (12/15)",
         "O/U 42.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 16.0,
+      "away_score": 10.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_SF_KC",
@@ -3795,10 +3854,10 @@
       "gameday": "2026-12-27",
       "gametime": "16:25",
       "weekday": "Sunday",
-      "home_win_probability": 0.354,
-      "away_win_probability": 0.646,
+      "home_win_probability": 0.421,
+      "away_win_probability": 0.579,
       "favored": "SF",
-      "raw_strength_score": -0.6,
+      "raw_strength_score": -0.32,
       "feature_breakdown": {
         "rank_coefficient_home": -1.0,
         "third_down_coefficient_home": -1.0,
@@ -3806,7 +3865,6 @@
         "ypp_def_coefficient_home": 1.0,
         "rest_coefficient_home": -1.0,
         "road_trip_coefficient_home": -1.0,
-        "streak_coefficient_home": 1.0,
         "stakes_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 2.0,
@@ -4063,9 +4121,10 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+2.5 +100 (12/25)",
+      "spread_current": "+2.5 -110 (12/27)",
       "spread_current_raw": 2.5,
       "spread_history": [
+        "+2.5 +100 (12/25)",
         "+3.0 -105 (12/22)",
         "+2.5 -104 (12/19)",
         "+2.5 -106 (12/18)",
@@ -4073,17 +4132,18 @@
         "+2.5 +100 (12/15)",
         "-3.0 +100 (8/31)"
       ],
-      "total_current": "O/U 47.5 (-104.0) (12/22)",
+      "total_current": "O/U 47.5 (-108.0) (12/27)",
       "total_history": [
+        "O/U 47.5 (-104.0) (12/22)",
         "O/U 47.5 (-105.0) (12/22)",
         "O/U 48.5 (+100.0) (12/18)",
         "O/U 48.5 (-112.0) (12/18)",
         "O/U 48.5 (-115.0) (12/15)",
         "O/U 46.5 (-110.0) (8/31)"
       ],
-      "home_score": null,
-      "away_score": null,
-      "is_final": false
+      "home_score": 20.0,
+      "away_score": 9.0,
+      "is_final": true
     },
     {
       "game_id": "2026_16_JAX_DAL",
@@ -4290,17 +4350,22 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -105 (12/22)",
+      "spread_current": "+3.5 -120 (12/27)",
       "spread_current_raw": 3.5,
       "spread_history": [
+        "+3.5 -108 (12/26)",
+        "+3.5 -105 (12/22)",
         "+3.5 -108 (12/22)",
         "+3.5 -110 (12/20)",
         "+3.5 -105 (12/17)",
         "+3.5 -115 (12/15)",
         "-3.0 -102 (8/31)"
       ],
-      "total_current": "O/U 55.5 (-105.0) (12/25)",
+      "total_current": "O/U 56.5 (-112.0) (12/27)",
       "total_history": [
+        "O/U 55.5 (-105.0) (12/27)",
+        "O/U 54.5 (-114.0) (12/26)",
+        "O/U 55.5 (-105.0) (12/25)",
         "O/U 54.5 (-115.0) (12/24)",
         "O/U 54.5 (-110.0) (12/22)",
         "O/U 54.5 (-105.0) (12/21)",
@@ -4366,7 +4431,7 @@
         {
           "name": "Amon-Ra St. Brown",
           "position": "WR",
-          "status": "Limited (practice) - Ribs",
+          "status": "Questionable",
           "trend": [
             {
               "date": "2026-12-26",
@@ -4377,6 +4442,11 @@
               "date": "2026-12-27",
               "report_status": null,
               "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Questionable",
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "28% target share (17 gm) &middot; 85% off. snaps"
@@ -4384,11 +4454,16 @@
         {
           "name": "Isiah Pacheco",
           "position": "RB",
-          "status": "Limited (practice) - Ankle",
+          "status": "Questionable",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Questionable",
               "practice_status": "Limited Participation in Practice"
             }
           ],
@@ -4397,37 +4472,101 @@
         {
           "name": "Devin Cochran",
           "position": "T",
-          "status": "Limited (practice) - Knee",
+          "status": "Questionable",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Questionable",
               "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": null
         },
         {
+          "name": "Trevor Nowaske",
+          "position": "LB",
+          "status": "Questionable",
+          "trend": [
+            {
+              "date": "2026-12-28",
+              "report_status": "Questionable",
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "8% def. snaps"
+        },
+        {
           "name": "Tyler Lacy",
           "position": "DE",
-          "status": "Limited (practice) - Shoulder",
+          "status": "Questionable",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
+              "practice_status": "Limited Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Questionable",
               "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "38% def. snaps"
         },
         {
-          "name": "Blake Miller",
+          "name": "Giovanni Manu",
           "position": "T",
-          "status": "DNP (practice) - Knee",
+          "status": "Out",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
+              "practice_status": "Full Participation in Practice"
+            }
+          ],
+          "usage_note": "28% off. snaps"
+        },
+        {
+          "name": "Thomas Harper",
+          "position": "S",
+          "status": "Out",
+          "trend": [
+            {
+              "date": "2026-12-26",
+              "report_status": null,
+              "practice_status": "Full Participation in Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
+              "practice_status": "Did Not Participate In Practice"
+            }
+          ],
+          "usage_note": "59% def. snaps"
+        },
+        {
+          "name": "Blake Miller",
+          "position": "T",
+          "status": "Out",
+          "trend": [
+            {
+              "date": "2026-12-26",
+              "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
               "practice_status": "Did Not Participate In Practice"
             }
           ],
@@ -4436,26 +4575,18 @@
       ],
       "away_injuries": [
         {
-          "name": "Chris Manhertz",
-          "position": "TE",
-          "status": "Limited (practice) - Knee",
-          "trend": [
-            {
-              "date": "2026-12-26",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "3% target share (2 gm) &middot; 18% off. snaps"
-        },
-        {
           "name": "Jon Runyan",
           "position": "G",
-          "status": "DNP (practice) - Knee",
+          "status": "Out",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
               "practice_status": "Did Not Participate In Practice"
             }
           ],
@@ -4464,12 +4595,17 @@
         {
           "name": "Darnell Mooney",
           "position": "WR",
-          "status": "DNP (practice) - Knee",
+          "status": "Out",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
               "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
+              "practice_status": "Limited Participation in Practice"
             }
           ],
           "usage_note": "14% target share (15 gm) &middot; 82% off. snaps"
@@ -4477,37 +4613,34 @@
         {
           "name": "Paulson Adebo",
           "position": "CB",
-          "status": "DNP (practice) - Shoulder",
+          "status": "Out",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
               "practice_status": "Did Not Participate In Practice"
             }
           ],
           "usage_note": "96% def. snaps"
         },
         {
-          "name": "Kayvon Thibodeaux",
-          "position": "LB",
-          "status": "Limited (practice) - Jaw",
-          "trend": [
-            {
-              "date": "2026-12-26",
-              "report_status": null,
-              "practice_status": "Limited Participation in Practice"
-            }
-          ],
-          "usage_note": "71% def. snaps"
-        },
-        {
           "name": "Deonte Banks",
           "position": "CB",
-          "status": "DNP (practice) - Concussion",
+          "status": "Out",
           "trend": [
             {
               "date": "2026-12-26",
               "report_status": null,
+              "practice_status": "Did Not Participate In Practice"
+            },
+            {
+              "date": "2026-12-28",
+              "report_status": "Out",
               "practice_status": "Did Not Participate In Practice"
             }
           ],
@@ -4519,15 +4652,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-5.5 -115 (12/22)",
+      "spread_current": "-5.5 -120 (12/27)",
       "spread_current_raw": -5.5,
       "spread_history": [
+        "-5.5 -115 (12/22)",
         "-6.5 -105 (12/21)",
         "-6.5 -110 (12/15)",
         "-4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 49.5 (-115.0) (12/22)",
+      "total_current": "O/U 50.5 (-105.0) (12/27)",
       "total_history": [
+        "O/U 49.5 (-115.0) (12/22)",
         "O/U 48.5 (-115.0) (12/21)",
         "O/U 48.5 (-110.0) (12/21)",
         "O/U 49.5 (-110.0) (8/31)"
