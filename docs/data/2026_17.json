@@ -62,14 +62,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-7.0 -110 (12/26)",
-      "spread_current_raw": -7.0,
+      "spread_current": "-7.5 -115 (12/28)",
+      "spread_current_raw": -7.5,
       "spread_history": [
+        "-7.0 -110 (12/26)",
         "-7.0 +100 (12/22)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 50.5 (-110.0) (12/26)",
+      "total_current": "O/U 51.5 (-115.0) (12/28)",
       "total_history": [
+        "O/U 51.5 (-105.0) (12/28)",
+        "O/U 50.5 (-110.0) (12/26)",
         "O/U 51.5 (-105.0) (12/22)",
         "O/U 51.5 (-110.0) (8/31)"
       ],
@@ -84,10 +87,10 @@
       "gameday": "2027-01-02",
       "gametime": "16:30",
       "weekday": "Saturday",
-      "home_win_probability": 0.633,
-      "away_win_probability": 0.367,
+      "home_win_probability": 0.629,
+      "away_win_probability": 0.371,
       "favored": "JAX",
-      "raw_strength_score": 0.55,
+      "raw_strength_score": 0.53,
       "feature_breakdown": {
         "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
@@ -96,7 +99,7 @@
         "rest_coefficient_home": -0.5,
         "road_trip_coefficient_home": -1.0,
         "streak_coefficient_home": -0.5,
-        "stakes_coefficient_home": -1.0
+        "stakes_coefficient_home": -2.0
       },
       "power_rating_implied_spread": 5.42,
       "neutral_site": false,
@@ -131,14 +134,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-7.5 -105 (12/27)",
-      "spread_current_raw": -7.5,
+      "spread_current": "-7.0 -106 (12/28)",
+      "spread_current_raw": -7.0,
       "spread_history": [
+        "-7.0 -115 (12/28)",
+        "-7.0 -110 (12/28)",
+        "-7.5 -105 (12/27)",
         "-7.5 -115 (12/22)",
         "-3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 46.5 (-110.0) (12/22)",
+      "total_current": "O/U 45.5 (-115.0) (12/28)",
       "total_history": [
+        "O/U 46.5 (-105.0) (12/28)",
+        "O/U 46.5 (-110.0) (12/22)",
         "O/U 48.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -197,13 +205,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+8.5 -116 (12/22)",
-      "spread_current_raw": 8.5,
+      "spread_current": "+7.0 -108 (12/28)",
+      "spread_current_raw": 7.0,
       "spread_history": [
+        "+7.5 -105 (12/28)",
+        "+8.5 -116 (12/22)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 46.5 (-105.0) (12/22)",
+      "total_current": "O/U 43.5 (-110.0) (12/28)",
       "total_history": [
+        "O/U 45.5 (-105.0) (12/28)",
+        "O/U 46.5 (-105.0) (12/22)",
         "O/U 45.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -261,9 +273,12 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-1.5 -110 (8/31)",
-      "spread_current_raw": -1.5,
-      "spread_history": [],
+      "spread_current": "+3.0 -112 (12/28)",
+      "spread_current_raw": 3.0,
+      "spread_history": [
+        "+2.5 +100 (12/28)",
+        "-1.5 -110 (8/31)"
+      ],
       "total_current": "O/U 44.5 (-115.0) (12/22)",
       "total_history": [
         "O/U 44.5 (-110.0) (8/31)"
@@ -323,13 +338,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -110 (12/22)",
+      "spread_current": "+3.5 -120 (12/28)",
       "spread_current_raw": 3.5,
       "spread_history": [
+        "+3.5 -115 (12/28)",
+        "+3.5 -110 (12/22)",
         "+5.5 -110 (8/31)"
       ],
-      "total_current": "O/U 45.5 (-120.0) (12/24)",
+      "total_current": "O/U 45.5 (-105.0) (12/28)",
       "total_history": [
+        "O/U 45.5 (-110.0) (12/28)",
+        "O/U 45.5 (-120.0) (12/24)",
         "O/U 45.5 (-110.0) (12/24)",
         "O/U 44.5 (-115.0) (12/22)",
         "O/U 42.5 (-110.0) (8/31)"
@@ -390,14 +409,19 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-6.5 -110 (12/26)",
-      "spread_current_raw": -6.5,
+      "spread_current": "-4.5 -115 (12/28)",
+      "spread_current_raw": -4.5,
       "spread_history": [
+        "-5.5 -110 (12/28)",
+        "-6.5 -110 (12/26)",
         "-5.5 -115 (12/22)",
         "+2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (+100.0) (12/22)",
+      "total_current": "O/U 39.5 (-116.0) (12/28)",
       "total_history": [
+        "O/U 39.5 (-112.0) (12/28)",
+        "O/U 39.5 (-115.0) (12/28)",
+        "O/U 40.5 (+100.0) (12/22)",
         "O/U 43.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -411,10 +435,10 @@
       "gameday": "2027-01-03",
       "gametime": "13:00",
       "weekday": "Sunday",
-      "home_win_probability": 0.721,
-      "away_win_probability": 0.279,
+      "home_win_probability": 0.71,
+      "away_win_probability": 0.29,
       "favored": "DAL",
-      "raw_strength_score": 0.95,
+      "raw_strength_score": 0.9,
       "feature_breakdown": {
         "rank_coefficient_home": 0.5,
         "third_down_coefficient_home": 1.0,
@@ -423,7 +447,7 @@
         "rest_coefficient_home": 0.5,
         "road_trip_coefficient_home": 1.0,
         "streak_coefficient_home": 0.5,
-        "stakes_coefficient_home": 1.0,
+        "stakes_coefficient_home": -2.0,
         "qb_coefficient_home": 1.0
       },
       "power_rating_implied_spread": 5.92,
@@ -461,14 +485,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-2.5 -104 (12/26)",
+      "spread_current": "-2.5 -116 (12/28)",
       "spread_current_raw": -2.5,
       "spread_history": [
+        "-1.5 -110 (12/28)",
+        "-2.5 -104 (12/26)",
         "-2.5 -110 (12/22)",
         "-4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 51.5 (-110.0) (12/27)",
+      "total_current": "O/U 52.5 (-115.0) (12/28)",
       "total_history": [
+        "O/U 52.5 (-110.0) (12/28)",
+        "O/U 51.5 (-110.0) (12/27)",
         "O/U 51.5 (-105.0) (12/25)",
         "O/U 52.5 (-110.0) (12/22)",
         "O/U 49.5 (-110.0) (8/31)"
@@ -531,14 +559,21 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+16.5 -115 (12/25)",
-      "spread_current_raw": 16.5,
+      "spread_current": "+17.5 -120 (12/28)",
+      "spread_current_raw": 17.5,
       "spread_history": [
+        "+16.5 -110 (12/28)",
+        "+14.5 -105 (12/28)",
+        "+16.5 -115 (12/25)",
         "+16.5 -110 (12/22)",
         "+7.5 -110 (8/31)"
       ],
-      "total_current": "O/U 47.5 (-110.0) (8/31)",
-      "total_history": [],
+      "total_current": "O/U 43.5 (-115.0) (12/28)",
+      "total_history": [
+        "O/U 44.5 (-110.0) (12/28)",
+        "O/U 46.5 (-115.0) (12/28)",
+        "O/U 47.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -597,13 +632,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -110 (12/27)",
-      "spread_current_raw": 3.0,
+      "spread_current": "+4.5 -110 (12/28)",
+      "spread_current_raw": 4.5,
       "spread_history": [
+        "+3.5 -106 (12/28)",
+        "+3.0 -110 (12/27)",
         "+3.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-105.0) (12/27)",
+      "total_current": "O/U 37.5 (-112.0) (12/28)",
       "total_history": [
+        "O/U 38.5 (-105.0) (12/28)",
+        "O/U 41.5 (-105.0) (12/27)",
         "O/U 41.5 (-115.0) (12/23)",
         "O/U 42.5 (-115.0) (12/22)",
         "O/U 39.5 (-110.0) (8/31)"
@@ -664,17 +703,20 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+4.5 -115 (12/26)",
-      "spread_current_raw": 4.5,
+      "spread_current": "+3.5 -108 (12/28)",
+      "spread_current_raw": 3.5,
       "spread_history": [
+        "+3.5 +100 (12/28)",
+        "+4.5 -115 (12/26)",
         "+3.0 -110 (12/26)",
         "+3.5 -105 (12/26)",
         "+3.5 -110 (12/25)",
         "+4.5 -115 (12/22)",
         "+4.5 -110 (8/31)"
       ],
-      "total_current": "O/U 41.5 (-110.0) (12/26)",
+      "total_current": "O/U 40.5 (-115.0) (12/28)",
       "total_history": [
+        "O/U 41.5 (-110.0) (12/26)",
         "O/U 40.5 (-115.0) (12/25)",
         "O/U 41.5 (-110.0) (12/23)",
         "O/U 42.5 (-115.0) (12/22)",
@@ -720,8 +762,8 @@
         },
         {
           "team": "PIT",
-          "depth_chart_starter": "Will Howard",
-          "normal_starter_used_for_elite_check": "Will Howard",
+          "depth_chart_starter": "Drew Allar",
+          "normal_starter_used_for_elite_check": "Drew Allar",
           "is_elite_starter": false,
           "backup_starting": false,
           "rookie_starting": false,
@@ -737,13 +779,16 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+1.5 -108 (12/22)",
+      "spread_current": "+1.5 -112 (12/28)",
       "spread_current_raw": 1.5,
       "spread_history": [
+        "+1.5 -108 (12/22)",
         "+1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 40.5 (-115.0) (12/22)",
+      "total_current": "O/U 38.5 (-105.0) (12/28)",
       "total_history": [
+        "O/U 38.5 (-114.0) (12/28)",
+        "O/U 40.5 (-115.0) (12/22)",
         "O/U 42.5 (-110.0) (8/31)"
       ],
       "home_score": null,
@@ -803,14 +848,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.5 -115 (12/27)",
-      "spread_current_raw": 3.5,
+      "spread_current": "+5.5 -110 (12/28)",
+      "spread_current_raw": 5.5,
       "spread_history": [
+        "+5.5 -105 (12/28)",
+        "+5.5 -110 (12/28)",
+        "+3.5 -115 (12/27)",
         "+3.0 -105 (12/22)",
         "+1.5 -105 (8/31)"
       ],
-      "total_current": "O/U 45.5 (-120.0) (12/24)",
+      "total_current": "O/U 46.5 (-108.0) (12/28)",
       "total_history": [
+        "O/U 45.5 (-120.0) (12/24)",
         "O/U 45.5 (-110.0) (12/22)",
         "O/U 42.5 (-110.0) (8/31)"
       ],
@@ -875,13 +924,15 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-3.5 -110 (12/22)",
-      "spread_current_raw": -3.5,
+      "spread_current": "-4.5 -105 (12/28)",
+      "spread_current_raw": -4.5,
       "spread_history": [
+        "-3.5 -110 (12/22)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 51.5 (-115.0) (12/26)",
+      "total_current": "O/U 51.5 (-108.0) (12/28)",
       "total_history": [
+        "O/U 51.5 (-115.0) (12/26)",
         "O/U 52.5 (-105.0) (12/22)",
         "O/U 49.5 (-110.0) (8/31)"
       ],
@@ -944,15 +995,21 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-17.5 -105 (12/23)",
+      "spread_current": "-17.5 +100 (12/28)",
       "spread_current_raw": -17.5,
       "spread_history": [
+        "-16.5 -115 (12/28)",
+        "-17.5 -105 (12/23)",
         "-16.5 -120 (12/23)",
         "-15.5 -120 (12/22)",
         "-1.5 -110 (8/31)"
       ],
-      "total_current": "O/U 45.5 (-110.0) (8/31)",
-      "total_history": [],
+      "total_current": "O/U 42.5 (+100.0) (12/28)",
+      "total_history": [
+        "O/U 43.5 (+100.0) (12/28)",
+        "O/U 44.5 (-110.0) (12/28)",
+        "O/U 45.5 (-110.0) (8/31)"
+      ],
       "home_score": null,
       "away_score": null,
       "is_final": false
@@ -983,9 +1040,9 @@
       "qb_candidates": [
         {
           "team": "NE",
-          "depth_chart_starter": "Tommy DeVito",
-          "normal_starter_used_for_elite_check": "Tommy DeVito",
-          "is_elite_starter": false,
+          "depth_chart_starter": "Drake Maye",
+          "normal_starter_used_for_elite_check": "Drake Maye",
+          "is_elite_starter": true,
           "backup_starting": false,
           "rookie_starting": false,
           "qb_value": 0.0,
@@ -1011,14 +1068,18 @@
         "home": [],
         "away": []
       },
-      "spread_current": "+3.0 -105 (12/25)",
+      "spread_current": "+3.0 -105 (12/28)",
       "spread_current_raw": 3.0,
       "spread_history": [
+        "+3.5 -115 (12/28)",
+        "+3.0 -105 (12/25)",
         "+3.5 -120 (12/22)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 39.5 (-110.0) (12/25)",
+      "total_current": "O/U 38.5 (-115.0) (12/28)",
       "total_history": [
+        "O/U 39.5 (+100.0) (12/28)",
+        "O/U 39.5 (-110.0) (12/25)",
         "O/U 38.5 (-105.0) (12/24)",
         "O/U 38.5 (-110.0) (12/22)",
         "O/U 42.5 (-110.0) (8/31)"
@@ -1034,16 +1095,17 @@
       "gameday": "2027-01-04",
       "gametime": "20:15",
       "weekday": "Monday",
-      "home_win_probability": 0.711,
-      "away_win_probability": 0.289,
+      "home_win_probability": 0.707,
+      "away_win_probability": 0.293,
       "favored": "GB",
-      "raw_strength_score": 0.9,
+      "raw_strength_score": 0.88,
       "feature_breakdown": {
         "rank_coefficient_home": 1.0,
         "third_down_coefficient_home": 1.0,
         "ypp_off_coefficient_home": 1.0,
         "ypp_def_coefficient_home": 1.0,
-        "road_trip_coefficient_home": -1.0
+        "road_trip_coefficient_home": -1.0,
+        "stakes_coefficient_home": -1.0
       },
       "power_rating_implied_spread": 2.25,
       "neutral_site": false,
@@ -1078,13 +1140,17 @@
         "home": [],
         "away": []
       },
-      "spread_current": "-4.5 -110 (12/22)",
-      "spread_current_raw": -4.5,
+      "spread_current": "-3.5 -110 (12/28)",
+      "spread_current_raw": -3.5,
       "spread_history": [
+        "-4.5 -110 (12/22)",
         "-2.5 -110 (8/31)"
       ],
-      "total_current": "O/U 45.5 (-110.0) (12/22)",
+      "total_current": "O/U 43.5 (-104.0) (12/28)",
       "total_history": [
+        "O/U 43.5 (-108.0) (12/28)",
+        "O/U 45.5 (-105.0) (12/28)",
+        "O/U 45.5 (-110.0) (12/22)",
         "O/U 42.5 (-110.0) (8/31)"
       ],
       "home_score": null,
